@@ -7927,6 +7927,7 @@ kace-sma-installer,http/misconfiguration/installer/kace-sma-installer.yaml
 klr300n-install,http/misconfiguration/installer/klr300n-installer.yaml
 knowledgetree-installer,http/misconfiguration/installer/knowledgetree-installer.yaml
 kodbox-installer,http/misconfiguration/installer/kodbox-installer.yaml
+komga-installer,http/misconfiguration/installer/komga-installer.yaml
 krayin-installer,http/misconfiguration/installer/krayin-installer.yaml
 leantime-install-page-exposed,http/misconfiguration/installer/leantime-install-page-exposed.yaml
 librenms-installer,http/misconfiguration/installer/librenms-installer.yaml

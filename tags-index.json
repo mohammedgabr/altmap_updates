@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T05:57:11Z",
+  "generated_at": "2026-11-29T05:08:09Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -28522,6 +28522,7 @@
       "upstream/http/misconfiguration/installer/klr300n-installer.yaml",
       "upstream/http/misconfiguration/installer/knowledgetree-installer.yaml",
       "upstream/http/misconfiguration/installer/kodbox-installer.yaml",
+      "upstream/http/misconfiguration/installer/komga-installer.yaml",
       "upstream/http/misconfiguration/installer/krayin-installer.yaml",
       "upstream/http/misconfiguration/installer/leantime-install-page-exposed.yaml",
       "upstream/http/misconfiguration/installer/librenms-installer.yaml",
@@ -34268,6 +34269,7 @@
       "upstream/http/misconfiguration/installer/klr300n-installer.yaml",
       "upstream/http/misconfiguration/installer/knowledgetree-installer.yaml",
       "upstream/http/misconfiguration/installer/kodbox-installer.yaml",
+      "upstream/http/misconfiguration/installer/komga-installer.yaml",
       "upstream/http/misconfiguration/installer/krayin-installer.yaml",
       "upstream/http/misconfiguration/installer/leantime-install-page-exposed.yaml",
       "upstream/http/misconfiguration/installer/librenms-installer.yaml",
@@ -37833,7 +37835,8 @@
       "upstream/http/cves/2026/CVE-2026-48053.yaml"
     ],
     "komga": [
-      "upstream/http/exposed-panels/komga-panel.yaml"
+      "upstream/http/exposed-panels/komga-panel.yaml",
+      "upstream/http/misconfiguration/installer/komga-installer.yaml"
     ],
     "komodo": [
       "upstream/http/technologies/komodo-detect.yaml"
@@ -42781,6 +42784,7 @@
       "upstream/http/misconfiguration/installer/klr300n-installer.yaml",
       "upstream/http/misconfiguration/installer/knowledgetree-installer.yaml",
       "upstream/http/misconfiguration/installer/kodbox-installer.yaml",
+      "upstream/http/misconfiguration/installer/komga-installer.yaml",
       "upstream/http/misconfiguration/installer/krayin-installer.yaml",
       "upstream/http/misconfiguration/installer/leantime-install-page-exposed.yaml",
       "upstream/http/misconfiguration/installer/librenms-installer.yaml",
@@ -75038,6 +75042,7 @@
       "upstream/http/misconfiguration/installer/klr300n-installer.yaml",
       "upstream/http/misconfiguration/installer/knowledgetree-installer.yaml",
       "upstream/http/misconfiguration/installer/kodbox-installer.yaml",
+      "upstream/http/misconfiguration/installer/komga-installer.yaml",
       "upstream/http/misconfiguration/installer/librenms-installer.yaml",
       "upstream/http/misconfiguration/installer/limesurvey-installer.yaml",
       "upstream/http/misconfiguration/installer/listmonk-installer.yaml",
