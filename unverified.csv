@@ -4173,6 +4173,7 @@ CVE-2026-124426,http/cves/2026/CVE-2026-124426.yaml
 CVE-2026-124450,http/cves/2026/CVE-2026-124450.yaml
 CVE-2026-125357,http/cves/2026/CVE-2026-125357.yaml
 CVE-2026-125444,http/cves/2026/CVE-2026-125444.yaml
+CVE-2026-125799,http/cves/2026/CVE-2026-125799.yaml
 CVE-2026-12583,http/cves/2026/CVE-2026-12583.yaml
 CVE-2026-12592,http/cves/2026/CVE-2026-12592.yaml
 CVE-2026-12609,http/cves/2026/CVE-2026-12609.yaml
@@ -4257,6 +4258,7 @@ CVE-2026-21445,http/cves/2026/CVE-2026-21445.yaml
 CVE-2026-21484,http/cves/2026/CVE-2026-21484.yaml
 CVE-2026-21589,http/cves/2026/CVE-2026-21589.yaml
 CVE-2026-21643,http/cves/2026/CVE-2026-21643.yaml
+CVE-2026-21726,http/cves/2026/CVE-2026-21726.yaml
 CVE-2026-21858,http/cves/2026/CVE-2026-21858.yaml
 CVE-2026-21859,http/cves/2026/CVE-2026-21859.yaml
 CVE-2026-21875,http/cves/2026/CVE-2026-21875.yaml
@@ -4993,6 +4995,7 @@ openemr-default-login,http/default-logins/openemr/openemr-default-login.yaml
 openlitespeed-default-login,http/default-logins/openlitespeed/openlitespeed-default-login.yaml
 openmediavault-default-login,http/default-logins/openmediavault/openmediavault-default-login.yaml
 openmetadata-default-login,http/default-logins/openmetadata/openmetadata-default-login.yaml
+openmrs-default-login,http/default-logins/openmrs/openmrs-default-login.yaml
 openplc-default-login,http/default-logins/openplc/openplc-default-login.yaml
 openproject-default-login,http/default-logins/openproject-default-login.yaml
 opensearch-dashboard-default-login,http/default-logins/opensearch-default-login.yaml
@@ -5046,6 +5049,7 @@ sato-default-login,http/default-logins/sato/sato-default-login.yaml
 seeddms-default-login,http/default-logins/seeddms/seeddms-default-login.yaml
 seeyon-a8-default-login,http/default-logins/seeyon/seeyon-a8-default-login.yaml
 seeyon-monitor-default-login,http/default-logins/seeyon/seeyon-monitor-default-login.yaml
+sensu-go-default-login,http/default-logins/sensu/sensu-go-default-login.yaml
 sequoiadb-default-login,http/default-logins/sequoiadb/sequoiadb-default-login.yaml
 showdoc-default-login,http/default-logins/showdoc/showdoc-default-login.yaml
 siemens-simatic-default-login,http/default-logins/siemens/siemens-simatic-default-login.yaml
@@ -5649,6 +5653,7 @@ gerapy-detect,http/exposed-panels/gerapy-detect.yaml
 gespage-panel,http/exposed-panels/gespage-panel.yaml
 ghe-encrypt-saml,http/exposed-panels/ghe-encrypt-saml.yaml
 ghost-panel,http/exposed-panels/ghost-panel.yaml
+ghostfolio-panel,http/exposed-panels/ghostfolio-panel.yaml
 gira-homeserver-homepage,http/exposed-panels/gira-homeserver-homepage.yaml
 gitblit-panel,http/exposed-panels/gitblit-panel.yaml
 gitea-login,http/exposed-panels/gitea-login.yaml
@@ -7725,6 +7730,7 @@ dont-panic-traceback,http/misconfiguration/dont-panic-traceback.yaml
 doris-dashboard,http/misconfiguration/doris-dashboard.yaml
 dragonfly-public-signup,http/misconfiguration/dragonfly-public-signup.yaml
 druid-monitor,http/misconfiguration/druid-monitor.yaml
+drupal-jsonapi-file-enum,http/misconfiguration/drupal/drupal-jsonapi-file-enum.yaml
 drupal-source-code-disclosure,http/misconfiguration/drupal/drupal-source-code-disclosure.yaml
 drupal-user-enum-ajax,http/misconfiguration/drupal/drupal-user-enum-ajax.yaml
 drupal-user-enum-redirect,http/misconfiguration/drupal/drupal-user-enum-redirect.yaml

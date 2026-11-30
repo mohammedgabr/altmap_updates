@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:08:09Z",
+  "generated_at": "2026-11-30T05:46:57Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -12838,6 +12838,7 @@
       "upstream/http/cves/2026/CVE-2026-124450.yaml",
       "upstream/http/cves/2026/CVE-2026-125357.yaml",
       "upstream/http/cves/2026/CVE-2026-125444.yaml",
+      "upstream/http/cves/2026/CVE-2026-125799.yaml",
       "upstream/http/cves/2026/CVE-2026-12583.yaml",
       "upstream/http/cves/2026/CVE-2026-12592.yaml",
       "upstream/http/cves/2026/CVE-2026-12609.yaml",
@@ -12919,6 +12920,7 @@
       "upstream/http/cves/2026/CVE-2026-21484.yaml",
       "upstream/http/cves/2026/CVE-2026-21589.yaml",
       "upstream/http/cves/2026/CVE-2026-21643.yaml",
+      "upstream/http/cves/2026/CVE-2026-21726.yaml",
       "upstream/http/cves/2026/CVE-2026-21858.yaml",
       "upstream/http/cves/2026/CVE-2026-21859.yaml",
       "upstream/http/cves/2026/CVE-2026-21875.yaml",
@@ -17702,6 +17704,7 @@
       "upstream/http/cves/2026/CVE-2026-124450.yaml",
       "upstream/http/cves/2026/CVE-2026-125357.yaml",
       "upstream/http/cves/2026/CVE-2026-125444.yaml",
+      "upstream/http/cves/2026/CVE-2026-125799.yaml",
       "upstream/http/cves/2026/CVE-2026-12583.yaml",
       "upstream/http/cves/2026/CVE-2026-12592.yaml",
       "upstream/http/cves/2026/CVE-2026-12609.yaml",
@@ -17783,6 +17786,7 @@
       "upstream/http/cves/2026/CVE-2026-21484.yaml",
       "upstream/http/cves/2026/CVE-2026-21589.yaml",
       "upstream/http/cves/2026/CVE-2026-21643.yaml",
+      "upstream/http/cves/2026/CVE-2026-21726.yaml",
       "upstream/http/cves/2026/CVE-2026-21858.yaml",
       "upstream/http/cves/2026/CVE-2026-21859.yaml",
       "upstream/http/cves/2026/CVE-2026-21875.yaml",
@@ -19189,6 +19193,7 @@
       "upstream/http/default-logins/openlitespeed/openlitespeed-default-login.yaml",
       "upstream/http/default-logins/openmediavault/openmediavault-default-login.yaml",
       "upstream/http/default-logins/openmetadata/openmetadata-default-login.yaml",
+      "upstream/http/default-logins/openmrs/openmrs-default-login.yaml",
       "upstream/http/default-logins/openplc/openplc-default-login.yaml",
       "upstream/http/default-logins/openproject-default-login.yaml",
       "upstream/http/default-logins/opensearch-default-login.yaml",
@@ -19242,6 +19247,7 @@
       "upstream/http/default-logins/seeddms/seeddms-default-login.yaml",
       "upstream/http/default-logins/seeyon/seeyon-a8-default-login.yaml",
       "upstream/http/default-logins/seeyon/seeyon-monitor-default-login.yaml",
+      "upstream/http/default-logins/sensu/sensu-go-default-login.yaml",
       "upstream/http/default-logins/sequoiadb/sequoiadb-default-login.yaml",
       "upstream/http/default-logins/showdoc/showdoc-default-login.yaml",
       "upstream/http/default-logins/siemens/siemens-simatic-default-login.yaml",
@@ -19700,6 +19706,7 @@
       "upstream/http/exposed-panels/friendica-panel.yaml",
       "upstream/http/exposed-panels/fusionauth-admin-panel.yaml",
       "upstream/http/exposed-panels/ghost-panel.yaml",
+      "upstream/http/exposed-panels/ghostfolio-panel.yaml",
       "upstream/http/exposed-panels/gitlab-explore.yaml",
       "upstream/http/exposed-panels/gocontrol-admin-panel.yaml",
       "upstream/http/exposed-panels/gotify-panel.yaml",
@@ -21573,6 +21580,7 @@
       "upstream/http/exposed-panels/gespage-panel.yaml",
       "upstream/http/exposed-panels/ghe-encrypt-saml.yaml",
       "upstream/http/exposed-panels/ghost-panel.yaml",
+      "upstream/http/exposed-panels/ghostfolio-panel.yaml",
       "upstream/http/exposed-panels/gira-homeserver-homepage.yaml",
       "upstream/http/exposed-panels/gitblit-panel.yaml",
       "upstream/http/exposed-panels/gitea-login.yaml",
@@ -25257,6 +25265,7 @@
       "upstream/http/cves/2026/CVE-2026-9082.yaml",
       "upstream/http/exposed-panels/drupal-login.yaml",
       "upstream/http/exposures/apis/drupal-jsonapi-user-listing.yaml",
+      "upstream/http/misconfiguration/drupal/drupal-jsonapi-file-enum.yaml",
       "upstream/http/misconfiguration/drupal/drupal-source-code-disclosure.yaml",
       "upstream/http/misconfiguration/drupal/drupal-user-enum-ajax.yaml",
       "upstream/http/misconfiguration/drupal/drupal-user-enum-redirect.yaml",
@@ -26661,6 +26670,7 @@
       "upstream/http/technologies/emqx-detect.yaml"
     ],
     "emr": [
+      "upstream/http/default-logins/openmrs/openmrs-default-login.yaml",
       "upstream/http/technologies/bahmni-detect.yaml",
       "upstream/http/technologies/openmrs-detect.yaml"
     ],
@@ -26781,6 +26791,7 @@
       "upstream/http/cves/2025/CVE-2025-59716.yaml",
       "upstream/http/exposures/files/a2a-agent-card-enum.yaml",
       "upstream/http/exposures/files/llms-file-enum.yaml",
+      "upstream/http/misconfiguration/drupal/drupal-jsonapi-file-enum.yaml",
       "upstream/http/misconfiguration/gerrit-account-enum.yaml",
       "upstream/http/misconfiguration/gitlab/gitlab-api-user-enum.yaml",
       "upstream/http/misconfiguration/gitlab/gitlab-user-enum.yaml",
@@ -27520,6 +27531,7 @@
       "upstream/http/cves/2026/CVE-2026-119199.yaml",
       "upstream/http/cves/2026/CVE-2026-120846.yaml",
       "upstream/http/cves/2026/CVE-2026-121853.yaml",
+      "upstream/http/cves/2026/CVE-2026-125799.yaml",
       "upstream/http/cves/2026/CVE-2026-129131.yaml",
       "upstream/http/cves/2026/CVE-2026-130352.yaml",
       "upstream/http/cves/2026/CVE-2026-1314.yaml",
@@ -28398,6 +28410,7 @@
       "upstream/http/misconfiguration/docker-daemon-exposed.yaml",
       "upstream/http/misconfiguration/docmosis-tornado-server.yaml",
       "upstream/http/misconfiguration/doris-dashboard.yaml",
+      "upstream/http/misconfiguration/drupal/drupal-jsonapi-file-enum.yaml",
       "upstream/http/misconfiguration/drupal/drupal-source-code-disclosure.yaml",
       "upstream/http/misconfiguration/drupal-directory-listing.yaml",
       "upstream/http/misconfiguration/dynamic-container-host.yaml",
@@ -29816,6 +29829,7 @@
     ],
     "finance": [
       "upstream/http/exposed-panels/addonfinance-portal.yaml",
+      "upstream/http/exposed-panels/ghostfolio-panel.yaml",
       "upstream/http/technologies/firefly-iii-detect.yaml"
     ],
     "find": [
@@ -30047,6 +30061,9 @@
     ],
     "flow": [
       "upstream/http/exposures/configs/flow-config-exposure.yaml"
+    ],
+    "flow-flow": [
+      "upstream/http/cves/2026/CVE-2026-125799.yaml"
     ],
     "flowable": [
       "upstream/http/technologies/flowable-detect.yaml"
@@ -31256,6 +31273,9 @@
       "upstream/http/cves/2023/CVE-2023-32235.yaml",
       "upstream/http/cves/2026/CVE-2026-26980.yaml"
     ],
+    "ghostfolio": [
+      "upstream/http/exposed-panels/ghostfolio-panel.yaml"
+    ],
     "ghsa": [
       "upstream/http/cves/2026/CVE-2026-59726.yaml",
       "upstream/http/vulnerabilities/arangodb/arangodb-auth-bypass.yaml"
@@ -31892,6 +31912,7 @@
       "upstream/http/cves/2025/CVE-2025-3415.yaml",
       "upstream/http/cves/2025/CVE-2025-4123.yaml",
       "upstream/http/cves/2025/CVE-2025-6197.yaml",
+      "upstream/http/cves/2026/CVE-2026-21726.yaml",
       "upstream/http/default-logins/grafana/grafana-default-login.yaml",
       "upstream/http/exposed-panels/grafana-detect.yaml",
       "upstream/http/exposures/apis/grafana-loki-api-exposure.yaml",
@@ -32536,6 +32557,7 @@
     ],
     "healthcare": [
       "upstream/http/default-logins/mirth/mirth-connect-default-login.yaml",
+      "upstream/http/default-logins/openmrs/openmrs-default-login.yaml",
       "upstream/http/technologies/bahmni-detect.yaml",
       "upstream/http/technologies/openboxes-detect.yaml",
       "upstream/http/technologies/openmrs-detect.yaml"
@@ -33671,6 +33693,7 @@
       "upstream/http/cves/2026/CVE-2026-8679.yaml",
       "upstream/http/cves/2026/CVE-2026-8839.yaml",
       "upstream/http/cves/2026/CVE-2026-89063.yaml",
+      "upstream/http/misconfiguration/drupal/drupal-jsonapi-file-enum.yaml",
       "upstream/http/vulnerabilities/wordpress/wp-haberadam-idor.yaml"
     ],
     "idp": [
@@ -36638,6 +36661,9 @@
     "json": [
       "upstream/http/exposures/files/aspnet-launchsettings-exposure.yaml"
     ],
+    "jsonapi": [
+      "upstream/http/misconfiguration/drupal/drupal-jsonapi-file-enum.yaml"
+    ],
     "jsonarraycontains": [
       "upstream/http/cves/2026/CVE-2026-76904.yaml"
     ],
@@ -39055,6 +39081,7 @@
       "upstream/http/cves/2026/CVE-2026-133968.yaml",
       "upstream/http/cves/2026/CVE-2026-1557.yaml",
       "upstream/http/cves/2026/CVE-2026-21589.yaml",
+      "upstream/http/cves/2026/CVE-2026-21726.yaml",
       "upstream/http/cves/2026/CVE-2026-22200.yaml",
       "upstream/http/cves/2026/CVE-2026-22557.yaml",
       "upstream/http/cves/2026/CVE-2026-22739.yaml",
@@ -40681,6 +40708,7 @@
       "upstream/http/token-spray/api-lokalise.yaml"
     ],
     "loki": [
+      "upstream/http/cves/2026/CVE-2026-21726.yaml",
       "upstream/http/exposures/apis/grafana-loki-api-exposure.yaml"
     ],
     "lokomedia": [
@@ -46461,6 +46489,7 @@
     ],
     "openmrs": [
       "upstream/http/cves/2018/CVE-2018-19276.yaml",
+      "upstream/http/default-logins/openmrs/openmrs-default-login.yaml",
       "upstream/http/technologies/openmrs-detect.yaml"
     ],
     "opennebula": [
@@ -50161,6 +50190,7 @@
       "upstream/http/exposed-panels/gerapy-detect.yaml",
       "upstream/http/exposed-panels/gespage-panel.yaml",
       "upstream/http/exposed-panels/ghost-panel.yaml",
+      "upstream/http/exposed-panels/ghostfolio-panel.yaml",
       "upstream/http/exposed-panels/gira-homeserver-homepage.yaml",
       "upstream/http/exposed-panels/gitblit-panel.yaml",
       "upstream/http/exposed-panels/gitea-login.yaml",
@@ -57766,6 +57796,7 @@
       "upstream/http/exposed-panels/docmost-panel.yaml",
       "upstream/http/exposed-panels/documenso-panel.yaml",
       "upstream/http/exposed-panels/donetick-panel.yaml",
+      "upstream/http/exposed-panels/ghostfolio-panel.yaml",
       "upstream/http/exposed-panels/inventree-panel.yaml",
       "upstream/http/exposed-panels/karakeep-panel.yaml",
       "upstream/http/exposed-panels/komga-panel.yaml",
@@ -57840,7 +57871,11 @@
       "upstream/http/cves/2022/CVE-2022-38130.yaml"
     ],
     "sensu": [
+      "upstream/http/default-logins/sensu/sensu-go-default-login.yaml",
       "upstream/http/exposed-panels/sensu-panel.yaml"
+    ],
+    "sensu-go": [
+      "upstream/http/default-logins/sensu/sensu-go-default-login.yaml"
     ],
     "sentimente": [
       "upstream/http/osint/user-enumeration/sentimente.yaml"
@@ -65070,6 +65105,7 @@
       "upstream/http/cves/2026/CVE-2026-125357.yaml",
       "upstream/http/cves/2026/CVE-2026-12609.yaml",
       "upstream/http/cves/2026/CVE-2026-12898.yaml",
+      "upstream/http/cves/2026/CVE-2026-21726.yaml",
       "upstream/http/cves/2026/CVE-2026-22557.yaml",
       "upstream/http/cves/2026/CVE-2026-22739.yaml",
       "upstream/http/cves/2026/CVE-2026-23482.yaml",
@@ -66020,6 +66056,7 @@
       "upstream/http/cves/2026/CVE-2026-124426.yaml",
       "upstream/http/cves/2026/CVE-2026-125357.yaml",
       "upstream/http/cves/2026/CVE-2026-125444.yaml",
+      "upstream/http/cves/2026/CVE-2026-125799.yaml",
       "upstream/http/cves/2026/CVE-2026-12583.yaml",
       "upstream/http/cves/2026/CVE-2026-12592.yaml",
       "upstream/http/cves/2026/CVE-2026-12609.yaml",
@@ -69242,6 +69279,7 @@
       "upstream/http/cves/2026/CVE-2026-110372.yaml",
       "upstream/http/cves/2026/CVE-2026-110447.yaml",
       "upstream/http/cves/2026/CVE-2026-114509.yaml",
+      "upstream/http/cves/2026/CVE-2026-114516.yaml",
       "upstream/http/cves/2026/CVE-2026-11565.yaml",
       "upstream/http/cves/2026/CVE-2026-115886.yaml",
       "upstream/http/cves/2026/CVE-2026-116548.yaml",
@@ -78886,6 +78924,7 @@
       "upstream/http/cves/2026/CVE-2026-123751.yaml",
       "upstream/http/cves/2026/CVE-2026-12394.yaml",
       "upstream/http/cves/2026/CVE-2026-125444.yaml",
+      "upstream/http/cves/2026/CVE-2026-125799.yaml",
       "upstream/http/cves/2026/CVE-2026-12583.yaml",
       "upstream/http/cves/2026/CVE-2026-12592.yaml",
       "upstream/http/cves/2026/CVE-2026-12741.yaml",
@@ -81900,6 +81939,7 @@
       "upstream/http/cves/2026/CVE-2026-123751.yaml",
       "upstream/http/cves/2026/CVE-2026-12394.yaml",
       "upstream/http/cves/2026/CVE-2026-125444.yaml",
+      "upstream/http/cves/2026/CVE-2026-125799.yaml",
       "upstream/http/cves/2026/CVE-2026-12583.yaml",
       "upstream/http/cves/2026/CVE-2026-12592.yaml",
       "upstream/http/cves/2026/CVE-2026-12741.yaml",
