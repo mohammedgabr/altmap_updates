@@ -1856,6 +1856,7 @@ CVE-2021-4449,http/cves/2021/CVE-2021-4449.yaml
 CVE-2021-44515,http/cves/2021/CVE-2021-44515.yaml
 CVE-2021-44528,http/cves/2021/CVE-2021-44528.yaml
 CVE-2021-44529,http/cves/2021/CVE-2021-44529.yaml
+CVE-2021-4458,http/cves/2021/CVE-2021-4458.yaml
 CVE-2021-4462,http/cves/2021/CVE-2021-4462.yaml
 CVE-2021-4463,http/cves/2021/CVE-2021-4463.yaml
 CVE-2021-4473,http/cves/2021/CVE-2021-4473.yaml
@@ -2955,6 +2956,8 @@ CVE-2023-5089,http/cves/2023/CVE-2023-5089.yaml
 CVE-2023-50917,http/cves/2023/CVE-2023-50917.yaml
 CVE-2023-50968,http/cves/2023/CVE-2023-50968.yaml
 CVE-2023-51409,http/cves/2023/CVE-2023-51409.yaml
+CVE-2023-51411,http/cves/2023/CVE-2023-51411.yaml
+CVE-2023-51412,http/cves/2023/CVE-2023-51412.yaml
 CVE-2023-51449,http/cves/2023/CVE-2023-51449.yaml
 CVE-2023-51467,http/cves/2023/CVE-2023-51467.yaml
 CVE-2023-5203,http/cves/2023/CVE-2023-5203.yaml
@@ -2974,6 +2977,7 @@ CVE-2023-5559,http/cves/2023/CVE-2023-5559.yaml
 CVE-2023-5561,http/cves/2023/CVE-2023-5561.yaml
 CVE-2023-5652,http/cves/2023/CVE-2023-5652.yaml
 CVE-2023-5815,http/cves/2023/CVE-2023-5815.yaml
+CVE-2023-5822,http/cves/2023/CVE-2023-5822.yaml
 CVE-2023-5830,http/cves/2023/CVE-2023-5830.yaml
 CVE-2023-5863,http/cves/2023/CVE-2023-5863.yaml
 CVE-2023-5914,http/cves/2023/CVE-2023-5914.yaml
@@ -3142,6 +3146,7 @@ CVE-2024-13630,http/cves/2024/CVE-2024-13630.yaml
 CVE-2024-13634,http/cves/2024/CVE-2024-13634.yaml
 CVE-2024-13726,http/cves/2024/CVE-2024-13726.yaml
 CVE-2024-13727,http/cves/2024/CVE-2024-13727.yaml
+CVE-2024-13744,http/cves/2024/CVE-2024-13744.yaml
 CVE-2024-1380,http/cves/2024/CVE-2024-1380.yaml
 CVE-2024-13853,http/cves/2024/CVE-2024-13853.yaml
 CVE-2024-13888,http/cves/2024/CVE-2024-13888.yaml
@@ -3163,7 +3168,9 @@ CVE-2024-20439,http/cves/2024/CVE-2024-20439.yaml
 CVE-2024-20440,http/cves/2024/CVE-2024-20440.yaml
 CVE-2024-2053,http/cves/2024/CVE-2024-2053.yaml
 CVE-2024-20767,http/cves/2024/CVE-2024-20767.yaml
+CVE-2024-2087,http/cves/2024/CVE-2024-2087.yaml
 CVE-2024-21136,http/cves/2024/CVE-2024-21136.yaml
+CVE-2024-2123,http/cves/2024/CVE-2024-2123.yaml
 CVE-2024-21410,http/cves/2024/CVE-2024-21410.yaml
 CVE-2024-21485,http/cves/2024/CVE-2024-21485.yaml
 CVE-2024-21633,http/cves/2024/CVE-2024-21633.yaml
@@ -3494,6 +3501,7 @@ CVE-2024-52875,http/cves/2024/CVE-2024-52875.yaml
 CVE-2024-5315,http/cves/2024/CVE-2024-5315.yaml
 CVE-2024-5333,http/cves/2024/CVE-2024-5333.yaml
 CVE-2024-5334,http/cves/2024/CVE-2024-5334.yaml
+CVE-2024-53504,http/cves/2024/CVE-2024-53504.yaml
 CVE-2024-53704,http/cves/2024/CVE-2024-53704.yaml
 CVE-2024-53900,http/cves/2024/CVE-2024-53900.yaml
 CVE-2024-53991,http/cves/2024/CVE-2024-53991.yaml
@@ -4155,6 +4163,7 @@ CVE-2026-115886,http/cves/2026/CVE-2026-115886.yaml
 CVE-2026-116000,http/cves/2026/CVE-2026-116000.yaml
 CVE-2026-116006,http/cves/2026/CVE-2026-116006.yaml
 CVE-2026-116067,http/cves/2026/CVE-2026-116067.yaml
+CVE-2026-116069,http/cves/2026/CVE-2026-116069.yaml
 CVE-2026-116070,http/cves/2026/CVE-2026-116070.yaml
 CVE-2026-116167,http/cves/2026/CVE-2026-116167.yaml
 CVE-2026-116192,http/cves/2026/CVE-2026-116192.yaml
@@ -4219,6 +4228,7 @@ CVE-2026-125812,http/cves/2026/CVE-2026-125812.yaml
 CVE-2026-12583,http/cves/2026/CVE-2026-12583.yaml
 CVE-2026-12592,http/cves/2026/CVE-2026-12592.yaml
 CVE-2026-12609,http/cves/2026/CVE-2026-12609.yaml
+CVE-2026-126997,http/cves/2026/CVE-2026-126997.yaml
 CVE-2026-12741,http/cves/2026/CVE-2026-12741.yaml
 CVE-2026-1277,http/cves/2026/CVE-2026-1277.yaml
 CVE-2026-12800,http/cves/2026/CVE-2026-12800.yaml
@@ -4259,6 +4269,7 @@ CVE-2026-14870,http/cves/2026/CVE-2026-14870.yaml
 CVE-2026-14894,http/cves/2026/CVE-2026-14894.yaml
 CVE-2026-1492,http/cves/2026/CVE-2026-1492.yaml
 CVE-2026-15015,http/cves/2026/CVE-2026-15015.yaml
+CVE-2026-15090,http/cves/2026/CVE-2026-15090.yaml
 CVE-2026-15094,http/cves/2026/CVE-2026-15094.yaml
 CVE-2026-1557,http/cves/2026/CVE-2026-1557.yaml
 CVE-2026-15733,http/cves/2026/CVE-2026-15733.yaml
@@ -5091,6 +5102,7 @@ telecom-gateway-default-login,http/default-logins/others/telecom-gateway-default
 owncast-default-login,http/default-logins/owncast-default-login.yaml
 panos-default-login,http/default-logins/paloalto/panos-default-login.yaml
 panabit-default-login,http/default-logins/panabit/panabit-default-login.yaml
+parseable-default-login,http/default-logins/parseable/parseable-default-login.yaml
 pcoweb-default-login,http/default-logins/pcoweb/pcoweb-default-login.yaml
 pensando-default-login,http/default-logins/pensando/pensando-default-login.yaml
 pentaho-default-login,http/default-logins/pentaho/pentaho-default-login.yaml
@@ -5672,6 +5684,7 @@ filecatalyst-panel,http/exposed-panels/filecatalyst-panel.yaml
 filegator-panel,http/exposed-panels/filegator-panel.yaml
 fiori-launchpad,http/exposed-panels/fiori-launchpad.yaml
 fiorilaunchpad-logon,http/exposed-panels/fiorilaunchpad-logon.yaml
+firefly-iii-panel,http/exposed-panels/firefly-iii-panel.yaml
 firemon-asset-manager-panel,http/exposed-panels/firemon-asset-manager-panel.yaml
 fireware-xtm-user-authentication,http/exposed-panels/fireware-xtm-user-authentication.yaml
 flahscookie-superadmin-panel,http/exposed-panels/flahscookie-superadmin-panel.yaml
@@ -8212,6 +8225,7 @@ mailpit-app-info-disclosure,http/misconfiguration/mailpit-app-info-disclosure.ya
 mamp-phpinfo-exposure,http/misconfiguration/mamp-phpinfo-exposure.yaml
 manage-cabinet-register,http/misconfiguration/manage-cabinet-register.yaml
 manage-engine-ad-search,http/misconfiguration/manage-engine-ad-search.yaml
+manticore-unauth,http/misconfiguration/manticore-unauth.yaml
 mapproxy-file-read,http/misconfiguration/mapproxy-file-read.yaml
 marimo-unauth,http/misconfiguration/marimo-auth-bypass.yaml
 meilisearch-unauth,http/misconfiguration/meilisearch-unauth.yaml
