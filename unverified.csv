@@ -2104,7 +2104,6 @@ CVE-2022-2467,http/cves/2022/CVE-2022-2467.yaml
 CVE-2022-24681,http/cves/2022/CVE-2022-24681.yaml
 CVE-2022-24682,http/cves/2022/CVE-2022-24682.yaml
 CVE-2022-24716,http/cves/2022/CVE-2022-24716.yaml
-CVE-2022-24816,http/cves/2022/CVE-2022-24816.yaml
 CVE-2022-24819,http/cves/2022/CVE-2022-24819.yaml
 CVE-2022-24856,http/cves/2022/CVE-2022-24856.yaml
 CVE-2022-2486,http/cves/2022/CVE-2022-2486.yaml
@@ -2166,6 +2165,7 @@ CVE-2022-27926,http/cves/2022/CVE-2022-27926.yaml
 CVE-2022-27927,http/cves/2022/CVE-2022-27927.yaml
 CVE-2022-27984,http/cves/2022/CVE-2022-27984.yaml
 CVE-2022-27985,http/cves/2022/CVE-2022-27985.yaml
+CVE-2022-28005,http/cves/2022/CVE-2022-28005.yaml
 CVE-2022-28032,http/cves/2022/CVE-2022-28032.yaml
 CVE-2022-28033,http/cves/2022/CVE-2022-28033.yaml
 CVE-2022-28079,http/cves/2022/CVE-2022-28079.yaml
@@ -2727,6 +2727,7 @@ CVE-2023-34843,http/cves/2023/CVE-2023-34843.yaml
 CVE-2023-34960,http/cves/2023/CVE-2023-34960.yaml
 CVE-2023-34990,http/cves/2023/CVE-2023-34990.yaml
 CVE-2023-34993,http/cves/2023/CVE-2023-34993.yaml
+CVE-2023-35042,http/cves/2023/CVE-2023-35042.yaml
 CVE-2023-35078,http/cves/2023/CVE-2023-35078.yaml
 CVE-2023-35082,http/cves/2023/CVE-2023-35082.yaml
 CVE-2023-35155,http/cves/2023/CVE-2023-35155.yaml
@@ -3264,6 +3265,7 @@ CVE-2024-29973,http/cves/2024/CVE-2024-29973.yaml
 CVE-2024-30163,http/cves/2024/CVE-2024-30163.yaml
 CVE-2024-30188,http/cves/2024/CVE-2024-30188.yaml
 CVE-2024-30194,http/cves/2024/CVE-2024-30194.yaml
+CVE-2024-30265,http/cves/2024/CVE-2024-30265.yaml
 CVE-2024-30269,http/cves/2024/CVE-2024-30269.yaml
 CVE-2024-3032,http/cves/2024/CVE-2024-3032.yaml
 CVE-2024-30464,http/cves/2024/CVE-2024-30464.yaml
@@ -3381,6 +3383,7 @@ CVE-2024-38773,http/cves/2024/CVE-2024-38773.yaml
 CVE-2024-38816,http/cves/2024/CVE-2024-38816.yaml
 CVE-2024-38819,http/cves/2024/CVE-2024-38819.yaml
 CVE-2024-38856,http/cves/2024/CVE-2024-38856.yaml
+CVE-2024-39205,http/cves/2024/CVE-2024-39205.yaml
 CVE-2024-3922,http/cves/2024/CVE-2024-3922.yaml
 CVE-2024-39250,http/cves/2024/CVE-2024-39250.yaml
 CVE-2024-39646,http/cves/2024/CVE-2024-39646.yaml
@@ -3453,6 +3456,7 @@ CVE-2024-47073,http/cves/2024/CVE-2024-47073.yaml
 CVE-2024-47308,http/cves/2024/CVE-2024-47308.yaml
 CVE-2024-47374,http/cves/2024/CVE-2024-47374.yaml
 CVE-2024-47533,http/cves/2024/CVE-2024-47533.yaml
+CVE-2024-47769,http/cves/2024/CVE-2024-47769.yaml
 CVE-2024-48248,http/cves/2024/CVE-2024-48248.yaml
 CVE-2024-48259,http/cves/2024/CVE-2024-48259.yaml
 CVE-2024-48307,http/cves/2024/CVE-2024-48307.yaml
@@ -4001,17 +4005,20 @@ CVE-2025-5701,http/cves/2025/CVE-2025-5701.yaml
 CVE-2025-57231,http/cves/2025/CVE-2025-57231.yaml
 CVE-2025-57618,http/cves/2025/CVE-2025-57618.yaml
 CVE-2025-5777,http/cves/2025/CVE-2025-5777.yaml
+CVE-2025-57773,http/cves/2025/CVE-2025-57773.yaml
 CVE-2025-57788,http/cves/2025/CVE-2025-57788.yaml
 CVE-2025-57789,http/cves/2025/CVE-2025-57789.yaml
 CVE-2025-57808,http/cves/2025/CVE-2025-57808.yaml
 CVE-2025-57819,http/cves/2025/CVE-2025-57819.yaml
 CVE-2025-57822,http/cves/2025/CVE-2025-57822.yaml
 CVE-2025-58044,http/cves/2025/CVE-2025-58044.yaml
+CVE-2025-58045,http/cves/2025/CVE-2025-58045.yaml
 CVE-2025-58179,http/cves/2025/CVE-2025-58179.yaml
 CVE-2025-58226,http/cves/2025/CVE-2025-58226.yaml
 CVE-2025-58360,http/cves/2025/CVE-2025-58360.yaml
 CVE-2025-58434,http/cves/2025/CVE-2025-58434.yaml
 CVE-2025-58443,http/cves/2025/CVE-2025-58443.yaml
+CVE-2025-58748,http/cves/2025/CVE-2025-58748.yaml
 CVE-2025-58751,http/cves/2025/CVE-2025-58751.yaml
 CVE-2025-59049,http/cves/2025/CVE-2025-59049.yaml
 CVE-2025-59136,http/cves/2025/CVE-2025-59136.yaml
@@ -4059,6 +4066,7 @@ CVE-2025-66516,http/cves/2025/CVE-2025-66516.yaml
 CVE-2025-66744,http/cves/2025/CVE-2025-66744.yaml
 CVE-2025-67303,http/cves/2025/CVE-2025-67303.yaml
 CVE-2025-68043,http/cves/2025/CVE-2025-68043.yaml
+CVE-2025-68155,http/cves/2025/CVE-2025-68155.yaml
 CVE-2025-68273,http/cves/2025/CVE-2025-68273.yaml
 CVE-2025-68461,http/cves/2025/CVE-2025-68461.yaml
 CVE-2025-68493,http/cves/2025/CVE-2025-68493.yaml
@@ -4228,6 +4236,7 @@ CVE-2026-125812,http/cves/2026/CVE-2026-125812.yaml
 CVE-2026-12583,http/cves/2026/CVE-2026-12583.yaml
 CVE-2026-12592,http/cves/2026/CVE-2026-12592.yaml
 CVE-2026-12609,http/cves/2026/CVE-2026-12609.yaml
+CVE-2026-126752,http/cves/2026/CVE-2026-126752.yaml
 CVE-2026-126997,http/cves/2026/CVE-2026-126997.yaml
 CVE-2026-12741,http/cves/2026/CVE-2026-12741.yaml
 CVE-2026-1277,http/cves/2026/CVE-2026-1277.yaml
@@ -4259,6 +4268,7 @@ CVE-2026-133469,http/cves/2026/CVE-2026-133469.yaml
 CVE-2026-133968,http/cves/2026/CVE-2026-133968.yaml
 CVE-2026-1340,http/cves/2026/CVE-2026-1340.yaml
 CVE-2026-134748,http/cves/2026/CVE-2026-134748.yaml
+CVE-2026-135273,http/cves/2026/CVE-2026-135273.yaml
 CVE-2026-1357,http/cves/2026/CVE-2026-1357.yaml
 CVE-2026-1368,http/cves/2026/CVE-2026-1368.yaml
 CVE-2026-13731,http/cves/2026/CVE-2026-13731.yaml
@@ -4317,6 +4327,7 @@ CVE-2026-2113,http/cves/2026/CVE-2026-2113.yaml
 CVE-2026-21445,http/cves/2026/CVE-2026-21445.yaml
 CVE-2026-21484,http/cves/2026/CVE-2026-21484.yaml
 CVE-2026-21589,http/cves/2026/CVE-2026-21589.yaml
+CVE-2026-21606,http/cves/2026/CVE-2026-21606.yaml
 CVE-2026-21643,http/cves/2026/CVE-2026-21643.yaml
 CVE-2026-21726,http/cves/2026/CVE-2026-21726.yaml
 CVE-2026-21858,http/cves/2026/CVE-2026-21858.yaml
@@ -4951,6 +4962,7 @@ dell-idrac9-default-login,http/default-logins/dell/dell-idrac9-default-login.yam
 emcecom-default-login,http/default-logins/dell/emcecom-default-login.yaml
 deluge-default-login,http/default-logins/deluge/deluge-default-login.yaml
 devdojo-voyager-default-login,http/default-logins/devdojo/devdojo-voyager-default-login.yaml
+devpi-default-login,http/default-logins/devpi-default-login.yaml
 dialogic-xms-default-login,http/default-logins/dialogic/dialogic-xms-default-login.yaml
 digital-watchdog-default-login,http/default-logins/digital-watchdog/digital-watchdog-default-login.yaml
 digitalrebar-default-login,http/default-logins/digitalrebar/digitalrebar-default-login.yaml
@@ -5033,6 +5045,7 @@ kanboard-default-login,http/default-logins/kanboard-default-login.yaml
 kerberos-agent-default-login,http/default-logins/kerberos-io/kerberos-agent-default-login.yaml
 kettle-default-login,http/default-logins/kettle/kettle-default-login.yaml
 klog-server-default-login,http/default-logins/klog-server-default-login.yaml
+koel-default-login,http/default-logins/koel/koel-default-login.yaml
 kuboard-default-login,http/default-logins/kuboard/kuboard-default-login.yaml
 leostream-default-login,http/default-logins/leostream/leostream-default-login.yaml
 limesurvey-default-login,http/default-logins/limesurvey-default-login.yaml
@@ -8246,6 +8259,7 @@ misconfigured-concrete5,http/misconfiguration/misconfigured-concrete5.yaml
 misconfigured-docker,http/misconfiguration/misconfigured-docker.yaml
 missing-cookie-samesite-strict,http/misconfiguration/missing-cookie-samesite-strict.yaml
 missing-sri,http/misconfiguration/missing-sri.yaml
+mitmweb-unauth,http/misconfiguration/mitmweb-unauth.yaml
 mixed-active-content,http/misconfiguration/mixed-active-content.yaml
 mixed-passive-content,http/misconfiguration/mixed-passive-content.yaml
 mlflow-unauth,http/misconfiguration/mlflow-unauth.yaml
@@ -11472,7 +11486,6 @@ opencpu-rce,http/vulnerabilities/opencpu/opencpu-rce.yaml
 oracle-ebs-bispgrapgh-file-read,http/vulnerabilities/oracle/oracle-ebs-bispgraph-file-access.yaml
 oracle-ebs-xss,http/vulnerabilities/oracle/oracle-ebs-xss.yaml
 oracle-siebel-xss,http/vulnerabilities/oracle/oracle-siebel-xss.yaml
-3cx-management-console,http/vulnerabilities/other/3cx-management-console.yaml
 74cms-sqli,http/vulnerabilities/other/74cms-sqli.yaml
 WSO2-2019-0598,http/vulnerabilities/other/WSO2-2019-0598.yaml
 accent-microcomputers-lfi,http/vulnerabilities/other/accent-microcomputers-lfi.yaml
