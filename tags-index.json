@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:34:10Z",
+  "generated_at": "2026-12-05T05:42:57Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -37836,7 +37836,6 @@
       "upstream/http/cves/2023/CVE-2023-34048.yaml",
       "upstream/http/cves/2023/CVE-2023-34192.yaml",
       "upstream/http/cves/2023/CVE-2023-34362.yaml",
-      "upstream/http/cves/2023/CVE-2023-35042.yaml",
       "upstream/http/cves/2023/CVE-2023-35078.yaml",
       "upstream/http/cves/2023/CVE-2023-35082.yaml",
       "upstream/http/cves/2023/CVE-2023-3519.yaml",
@@ -37887,7 +37886,6 @@
       "upstream/http/cves/2024/CVE-2024-28995.yaml",
       "upstream/http/cves/2024/CVE-2024-29059.yaml",
       "upstream/http/cves/2024/CVE-2024-29824.yaml",
-      "upstream/http/cves/2024/CVE-2024-30265.yaml",
       "upstream/http/cves/2024/CVE-2024-32113.yaml",
       "upstream/http/cves/2024/CVE-2024-3272.yaml",
       "upstream/http/cves/2024/CVE-2024-3273.yaml",
@@ -38006,7 +38004,6 @@
       "upstream/http/cves/2026/CVE-2026-110447.yaml",
       "upstream/http/cves/2026/CVE-2026-116606.yaml",
       "upstream/http/cves/2026/CVE-2026-119977.yaml",
-      "upstream/http/cves/2026/CVE-2026-126752.yaml",
       "upstream/http/cves/2026/CVE-2026-1281.yaml",
       "upstream/http/cves/2026/CVE-2026-129243.yaml",
       "upstream/http/cves/2026/CVE-2026-129448.yaml",
@@ -69141,6 +69138,7 @@
       "upstream/http/cves/2022/CVE-2022-27925.yaml",
       "upstream/http/cves/2022/CVE-2022-27926.yaml",
       "upstream/http/cves/2022/CVE-2022-27927.yaml",
+      "upstream/http/cves/2022/CVE-2022-28005.yaml",
       "upstream/http/cves/2022/CVE-2022-28079.yaml",
       "upstream/http/cves/2022/CVE-2022-28219.yaml",
       "upstream/http/cves/2022/CVE-2022-28290.yaml",
@@ -69978,6 +69976,7 @@
       "upstream/http/cves/2025/CVE-2025-34038.yaml",
       "upstream/http/cves/2025/CVE-2025-34040.yaml",
       "upstream/http/cves/2025/CVE-2025-34045.yaml",
+      "upstream/http/cves/2025/CVE-2025-34073.yaml",
       "upstream/http/cves/2025/CVE-2025-34141.yaml",
       "upstream/http/cves/2025/CVE-2025-34143.yaml",
       "upstream/http/cves/2025/CVE-2025-3415.yaml",
