@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:42:57Z",
+  "generated_at": "2026-12-06T05:26:17Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -70364,6 +70364,7 @@
       "upstream/http/cves/2026/CVE-2026-58644.yaml",
       "upstream/http/cves/2026/CVE-2026-59309.yaml",
       "upstream/http/cves/2026/CVE-2026-59310.yaml",
+      "upstream/http/cves/2026/CVE-2026-59726.yaml",
       "upstream/http/cves/2026/CVE-2026-59774.yaml",
       "upstream/http/cves/2026/CVE-2026-59822.yaml",
       "upstream/http/cves/2026/CVE-2026-60004.yaml",
