@@ -809,7 +809,6 @@ CVE-2018-9205,http/cves/2018/CVE-2018-9205.yaml
 CVE-2018-9206,http/cves/2018/CVE-2018-9206.yaml
 CVE-2018-9845,http/cves/2018/CVE-2018-9845.yaml
 CVE-2018-9995,http/cves/2018/CVE-2018-9995.yaml
-CVE-2019-10647,http/cves/2018/CVE-2019-10647.yaml
 CVE-2019-0192,http/cves/2019/CVE-2019-0192.yaml
 CVE-2019-0193,http/cves/2019/CVE-2019-0193.yaml
 CVE-2019-0221,http/cves/2019/CVE-2019-0221.yaml
@@ -825,6 +824,7 @@ CVE-2019-1010290,http/cves/2019/CVE-2019-1010290.yaml
 CVE-2019-10232,http/cves/2019/CVE-2019-10232.yaml
 CVE-2019-10405,http/cves/2019/CVE-2019-10405.yaml
 CVE-2019-10475,http/cves/2019/CVE-2019-10475.yaml
+CVE-2019-10647,http/cves/2019/CVE-2019-10647.yaml
 CVE-2019-10692,http/cves/2019/CVE-2019-10692.yaml
 CVE-2019-10717,http/cves/2019/CVE-2019-10717.yaml
 CVE-2019-10758,http/cves/2019/CVE-2019-10758.yaml
@@ -3670,7 +3670,6 @@ CVE-2024-9796,http/cves/2024/CVE-2024-9796.yaml
 CVE-2024-9916,http/cves/2024/CVE-2024-9916.yaml
 CVE-2024-9935,http/cves/2024/CVE-2024-9935.yaml
 CVE-2024-9989,http/cves/2024/CVE-2024-9989.yaml
-CVE-2026-65600,http/cves/2024/CVE-2026-65600.yaml
 CVE-2025-0107,http/cves/2025/CVE-2025-0107.yaml
 CVE-2025-0108,http/cves/2025/CVE-2025-0108.yaml
 CVE-2025-0133,http/cves/2025/CVE-2025-0133.yaml
@@ -3713,6 +3712,7 @@ CVE-2025-12841,http/cves/2025/CVE-2025-12841.yaml
 CVE-2025-1302,http/cves/2025/CVE-2025-1302.yaml
 CVE-2025-1303,http/cves/2025/CVE-2025-1303.yaml
 CVE-2025-13138,http/cves/2025/CVE-2025-13138.yaml
+CVE-2025-13206,http/cves/2025/CVE-2025-13206.yaml
 CVE-2025-1323,http/cves/2025/CVE-2025-1323.yaml
 CVE-2025-13315,http/cves/2025/CVE-2025-13315.yaml
 CVE-2025-13339,http/cves/2025/CVE-2025-13339.yaml
@@ -4064,6 +4064,7 @@ CVE-2025-63387,http/cves/2025/CVE-2025-63387.yaml
 CVE-2025-6389,http/cves/2025/CVE-2025-6389.yaml
 CVE-2025-6403,http/cves/2025/CVE-2025-6403.yaml
 CVE-2025-64095,http/cves/2025/CVE-2025-64095.yaml
+CVE-2025-64163,http/cves/2025/CVE-2025-64163.yaml
 CVE-2025-64179,http/cves/2025/CVE-2025-64179.yaml
 CVE-2025-64328,http/cves/2025/CVE-2025-64328.yaml
 CVE-2025-64446,http/cves/2025/CVE-2025-64446.yaml
@@ -4111,7 +4112,6 @@ CVE-2025-9316,http/cves/2025/CVE-2025-9316.yaml
 CVE-2025-9744,http/cves/2025/CVE-2025-9744.yaml
 CVE-2025-9808,http/cves/2025/CVE-2025-9808.yaml
 CVE-2025-9985,http/cves/2025/CVE-2025-9985.yaml
-CVE-2025-13206,http/cves/2026/CVE-2025-13206.yaml
 CVE-2026-0545,http/cves/2026/CVE-2026-0545.yaml
 CVE-2026-0558,http/cves/2026/CVE-2026-0558.yaml
 CVE-2026-0560,http/cves/2026/CVE-2026-0560.yaml
@@ -4169,6 +4169,7 @@ CVE-2026-110447,http/cves/2026/CVE-2026-110447.yaml
 CVE-2026-110706,http/cves/2026/CVE-2026-110706.yaml
 CVE-2026-111057,http/cves/2026/CVE-2026-111057.yaml
 CVE-2026-1115,http/cves/2026/CVE-2026-1115.yaml
+CVE-2026-111925,http/cves/2026/CVE-2026-111925.yaml
 CVE-2026-112244,http/cves/2026/CVE-2026-112244.yaml
 CVE-2026-112866,http/cves/2026/CVE-2026-112866.yaml
 CVE-2026-112947,http/cves/2026/CVE-2026-112947.yaml
@@ -4270,6 +4271,7 @@ CVE-2026-130352,http/cves/2026/CVE-2026-130352.yaml
 CVE-2026-130353,http/cves/2026/CVE-2026-130353.yaml
 CVE-2026-1306,http/cves/2026/CVE-2026-1306.yaml
 CVE-2026-130765,http/cves/2026/CVE-2026-130765.yaml
+CVE-2026-130789,http/cves/2026/CVE-2026-130789.yaml
 CVE-2026-130841,http/cves/2026/CVE-2026-130841.yaml
 CVE-2026-1314,http/cves/2026/CVE-2026-1314.yaml
 CVE-2026-13147,http/cves/2026/CVE-2026-13147.yaml
@@ -4288,6 +4290,7 @@ CVE-2026-1368,http/cves/2026/CVE-2026-1368.yaml
 CVE-2026-13731,http/cves/2026/CVE-2026-13731.yaml
 CVE-2026-140348,http/cves/2026/CVE-2026-140348.yaml
 CVE-2026-1405,http/cves/2026/CVE-2026-1405.yaml
+CVE-2026-142748,http/cves/2026/CVE-2026-142748.yaml
 CVE-2026-14483,http/cves/2026/CVE-2026-14483.yaml
 CVE-2026-14491,http/cves/2026/CVE-2026-14491.yaml
 CVE-2026-14554,http/cves/2026/CVE-2026-14554.yaml
@@ -4758,6 +4761,7 @@ CVE-2026-64849,http/cves/2026/CVE-2026-64849.yaml
 CVE-2026-64858,http/cves/2026/CVE-2026-64858.yaml
 CVE-2026-6495,http/cves/2026/CVE-2026-6495.yaml
 CVE-2026-65442,http/cves/2026/CVE-2026-65442.yaml
+CVE-2026-65600,http/cves/2026/CVE-2026-65600.yaml
 CVE-2026-65694,http/cves/2026/CVE-2026-65694.yaml
 CVE-2026-65761,http/cves/2026/CVE-2026-65761.yaml
 CVE-2026-65919,http/cves/2026/CVE-2026-65919.yaml
@@ -4776,6 +4780,7 @@ CVE-2026-71209,http/cves/2026/CVE-2026-71209.yaml
 CVE-2026-71362,http/cves/2026/CVE-2026-71362.yaml
 CVE-2026-71427,http/cves/2026/CVE-2026-71427.yaml
 CVE-2026-72529,http/cves/2026/CVE-2026-72529.yaml
+CVE-2026-72530,http/cves/2026/CVE-2026-72530.yaml
 CVE-2026-72788,http/cves/2026/CVE-2026-72788.yaml
 CVE-2026-72867,http/cves/2026/CVE-2026-72867.yaml
 CVE-2026-72898,http/cves/2026/CVE-2026-72898.yaml
@@ -4857,6 +4862,7 @@ CVE-2026-89013,http/cves/2026/CVE-2026-89013.yaml
 CVE-2026-89026,http/cves/2026/CVE-2026-89026.yaml
 CVE-2026-89063,http/cves/2026/CVE-2026-89063.yaml
 CVE-2026-89079,http/cves/2026/CVE-2026-89079.yaml
+CVE-2026-89324,http/cves/2026/CVE-2026-89324.yaml
 CVE-2026-90436,http/cves/2026/CVE-2026-90436.yaml
 CVE-2026-9062,http/cves/2026/CVE-2026-9062.yaml
 CVE-2026-90774,http/cves/2026/CVE-2026-90774.yaml
@@ -5016,6 +5022,7 @@ frp-default-login,http/default-logins/frps/frp-default-login.yaml
 fuelcms-default-login,http/default-logins/fuelcms/fuelcms-default-login.yaml
 fuji-xerox-default-login,http/default-logins/fuji-xerox/fuji-xerox-default-login.yaml
 geoserver-default-login,http/default-logins/geoserver/geoserver-default-login.yaml
+gerapy-default-login,http/default-logins/gerapy/gerapy-default-login.yaml
 gitblit-default-login,http/default-logins/gitblit/gitblit-default-login.yaml
 gitlab-weak-login,http/default-logins/gitlab/gitlab-weak-login.yaml
 gitness-default-login,http/default-logins/gitness-default-login.yaml
@@ -5197,6 +5204,7 @@ szhe-default-login,http/default-logins/szhe/szhe-default-login.yaml
 tdengine-default-login,http/default-logins/tdengine/tdengine-default-login.yaml
 technitium-dns-server-default-login,http/default-logins/technitium/technitium-dns-server-default-login.yaml
 thehive-default-login,http/default-logins/thehive/thehive-default-login.yaml
+thingsboard-default-login,http/default-logins/thingsboard/thingsboard-default-login.yaml
 timekeeper-default-login,http/default-logins/timekeeper/timekeeper-default-login.yaml
 tiny-filemanager-default-login,http/default-logins/tiny-file-manager-default-login.yaml
 tooljet-default-login,http/default-logins/tooljet/tooljet-default-login.yaml
@@ -6855,6 +6863,7 @@ freshrss-fever-api,http/exposures/apis/freshrss-fever-api.yaml
 frigate-api-exposure,http/exposures/apis/frigate-api-exposure.yaml
 grafana-loki-api-exposure,http/exposures/apis/grafana-loki-api-exposure.yaml
 jeecg-boot-swagger,http/exposures/apis/jeecg-boot-swagger.yaml
+kedro-viz-exposure,http/exposures/apis/kedro-viz-exposure.yaml
 langflow-api-exposure,http/exposures/apis/langflow-api-exposure.yaml
 mcp-streamable-http-exposure,http/exposures/apis/mcp-streamable-http-exposure.yaml
 openapi,http/exposures/apis/openapi.yaml
@@ -7858,6 +7867,7 @@ deployment-interface-exposed,http/misconfiguration/deployment-interface-exposed.
 dgraph-dashboard-exposure,http/misconfiguration/dgraph-dashboard-exposure.yaml
 directory-listing-no-host-header,http/misconfiguration/directory-listing-no-host-header.yaml
 django-debug-config-enabled,http/misconfiguration/django-debug-config-enabled.yaml
+django-silk-unauth,http/misconfiguration/django-silk-unauth.yaml
 dlink-config-dump,http/misconfiguration/dlink-config-dump.yaml
 dlink-dsl2600u-rom0-disclosure,http/misconfiguration/dlink-dsl2600u-rom0-disclosure.yaml
 dlink-n300-backup,http/misconfiguration/dlink-n300-backup.yaml
@@ -11520,6 +11530,7 @@ nuxt-js-lfi,http/vulnerabilities/nuxt/nuxt-js-lfi.yaml
 nuxt-js-semi-lfi,http/vulnerabilities/nuxt/nuxt-js-semi-lfi.yaml
 nuxt-js-xss,http/vulnerabilities/nuxt/nuxt-js-xss.yaml
 odoo-xss,http/vulnerabilities/odoo-xss.yaml
+opencloud-caldav-auth-bypass,http/vulnerabilities/opencloud/opencloud-caldav-auth-bypass.yaml
 opencpu-rce,http/vulnerabilities/opencpu/opencpu-rce.yaml
 oracle-ebs-bispgrapgh-file-read,http/vulnerabilities/oracle/oracle-ebs-bispgraph-file-access.yaml
 oracle-ebs-xss,http/vulnerabilities/oracle/oracle-ebs-xss.yaml
