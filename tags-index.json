@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:36:03Z",
+  "generated_at": "2026-12-11T13:17:07Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -1888,6 +1888,7 @@
       "upstream/http/cves/2026/CVE-2026-41042.yaml",
       "upstream/http/cves/2026/CVE-2026-44825.yaml",
       "upstream/http/cves/2026/CVE-2026-50229.yaml",
+      "upstream/http/cves/2026/CVE-2026-68524.yaml",
       "upstream/http/cves/2026/CVE-2026-90436.yaml",
       "upstream/http/default-logins/activemq/activemq-artemis-default-login.yaml",
       "upstream/http/default-logins/activemq/activemq-default-login.yaml",
@@ -3023,6 +3024,7 @@
       "upstream/http/cves/2023/CVE-2023-5074.yaml",
       "upstream/http/cves/2023/CVE-2023-54335.yaml",
       "upstream/http/cves/2023/CVE-2023-54391.yaml",
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-6329.yaml",
       "upstream/http/cves/2023/CVE-2023-6875.yaml",
       "upstream/http/cves/2023/CVE-2023-7028.yaml",
@@ -9991,6 +9993,7 @@
       "upstream/http/cves/2020/CVE-2020-22209.yaml",
       "upstream/http/cves/2020/CVE-2020-22210.yaml",
       "upstream/http/cves/2020/CVE-2020-22211.yaml",
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/cves/2020/CVE-2020-22840.yaml",
       "upstream/http/cves/2020/CVE-2020-23015.yaml",
       "upstream/http/cves/2020/CVE-2020-23517.yaml",
@@ -11801,6 +11804,7 @@
       "upstream/http/cves/2023/CVE-2023-5375.yaml",
       "upstream/http/cves/2023/CVE-2023-54335.yaml",
       "upstream/http/cves/2023/CVE-2023-54391.yaml",
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-5556.yaml",
       "upstream/http/cves/2023/CVE-2023-5558.yaml",
       "upstream/http/cves/2023/CVE-2023-5559.yaml",
@@ -13600,6 +13604,7 @@
       "upstream/http/cves/2026/CVE-2026-66914.yaml",
       "upstream/http/cves/2026/CVE-2026-67208.yaml",
       "upstream/http/cves/2026/CVE-2026-6826.yaml",
+      "upstream/http/cves/2026/CVE-2026-68524.yaml",
       "upstream/http/cves/2026/CVE-2026-6854.yaml",
       "upstream/http/cves/2026/CVE-2026-6875.yaml",
       "upstream/http/cves/2026/CVE-2026-69083.yaml",
@@ -14937,6 +14942,7 @@
       "upstream/http/cves/2020/CVE-2020-22209.yaml",
       "upstream/http/cves/2020/CVE-2020-22210.yaml",
       "upstream/http/cves/2020/CVE-2020-22211.yaml",
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/cves/2020/CVE-2020-22840.yaml",
       "upstream/http/cves/2020/CVE-2020-23015.yaml",
       "upstream/http/cves/2020/CVE-2020-23517.yaml",
@@ -16798,6 +16804,7 @@
       "upstream/http/cves/2023/CVE-2023-5375.yaml",
       "upstream/http/cves/2023/CVE-2023-54335.yaml",
       "upstream/http/cves/2023/CVE-2023-54391.yaml",
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-5556.yaml",
       "upstream/http/cves/2023/CVE-2023-5558.yaml",
       "upstream/http/cves/2023/CVE-2023-5559.yaml",
@@ -18613,6 +18620,7 @@
       "upstream/http/cves/2026/CVE-2026-66914.yaml",
       "upstream/http/cves/2026/CVE-2026-67208.yaml",
       "upstream/http/cves/2026/CVE-2026-6826.yaml",
+      "upstream/http/cves/2026/CVE-2026-68524.yaml",
       "upstream/http/cves/2026/CVE-2026-6854.yaml",
       "upstream/http/cves/2026/CVE-2026-6875.yaml",
       "upstream/http/cves/2026/CVE-2026-69083.yaml",
@@ -36849,6 +36857,7 @@
       "upstream/http/technologies/jhipster-detect.yaml"
     ],
     "jinfornet": [
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/vulnerabilities/other/jinfornet-jreport-lfi.yaml"
     ],
     "jinhe": [
@@ -37337,6 +37346,7 @@
       "upstream/http/cves/2023/CVE-2023-41599.yaml"
     ],
     "jreport": [
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/vulnerabilities/other/jinfornet-jreport-lfi.yaml"
     ],
     "js": [
@@ -37927,6 +37937,7 @@
       "upstream/http/cves/2020/CVE-2020-17519.yaml",
       "upstream/http/cves/2020/CVE-2020-17530.yaml",
       "upstream/http/cves/2020/CVE-2020-1956.yaml",
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/cves/2020/CVE-2020-25078.yaml",
       "upstream/http/cves/2020/CVE-2020-25213.yaml",
       "upstream/http/cves/2020/CVE-2020-25223.yaml",
@@ -38104,6 +38115,7 @@
       "upstream/http/cves/2023/CVE-2023-49103.yaml",
       "upstream/http/cves/2023/CVE-2023-4966.yaml",
       "upstream/http/cves/2023/CVE-2023-52163.yaml",
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-6549.yaml",
       "upstream/http/cves/2023/CVE-2023-7028.yaml",
       "upstream/http/cves/2024/CVE-2024-0012.yaml",
@@ -38146,7 +38158,6 @@
       "upstream/http/cves/2024/CVE-2024-42009.yaml",
       "upstream/http/cves/2024/CVE-2024-4358.yaml",
       "upstream/http/cves/2024/CVE-2024-45195.yaml",
-      "upstream/http/cves/2024/CVE-2024-45506.yaml",
       "upstream/http/cves/2024/CVE-2024-4577.yaml",
       "upstream/http/cves/2024/CVE-2024-48248.yaml",
       "upstream/http/cves/2024/CVE-2024-4879.yaml",
@@ -39525,6 +39536,7 @@
       "upstream/http/cves/2020/CVE-2020-17518.yaml",
       "upstream/http/cves/2020/CVE-2020-17519.yaml",
       "upstream/http/cves/2020/CVE-2020-19360.yaml",
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/cves/2020/CVE-2020-23575.yaml",
       "upstream/http/cves/2020/CVE-2020-24285.yaml",
       "upstream/http/cves/2020/CVE-2020-24571.yaml",
@@ -40416,6 +40428,7 @@
     ],
     "linux": [
       "upstream/http/cves/2022/CVE-2022-47986.yaml",
+      "upstream/http/cves/2026/CVE-2026-68524.yaml",
       "upstream/http/exposed-panels/aapanel-linux-panel.yaml",
       "upstream/http/fuzzing/linux-lfi-fuzzing.yaml",
       "upstream/http/vulnerabilities/generic/generic-linux-lfi.yaml",
@@ -45721,8 +45734,7 @@
       "upstream/http/technologies/nginx-opencloudos-test-page.yaml",
       "upstream/http/vulnerabilities/other/nginx-merge-slashes-path-traversal.yaml",
       "upstream/http/vulnerabilities/other/nginx-module-vts-xss.yaml",
-      "upstream/http/vulnerabilities/other/nginx-webui-rce.yaml",
-      "upstream/http/vulnerabilities/other/nginxwebui-runcmd-rce.yaml"
+      "upstream/http/vulnerabilities/other/nginx-webui-rce.yaml"
     ],
     "nginx-ui": [
       "upstream/http/cves/2026/CVE-2026-27944.yaml",
@@ -45733,8 +45745,8 @@
       "upstream/http/cves/2026/CVE-2026-129171.yaml"
     ],
     "nginxwebui": [
-      "upstream/http/vulnerabilities/other/nginx-webui-rce.yaml",
-      "upstream/http/vulnerabilities/other/nginxwebui-runcmd-rce.yaml"
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
+      "upstream/http/vulnerabilities/other/nginx-webui-rce.yaml"
     ],
     "ngrok": [
       "upstream/http/misconfiguration/ngrok-status-page.yaml",
@@ -46838,6 +46850,7 @@
       "upstream/http/cves/2024/CVE-2024-36104.yaml",
       "upstream/http/cves/2024/CVE-2024-38856.yaml",
       "upstream/http/cves/2024/CVE-2024-45195.yaml",
+      "upstream/http/cves/2026/CVE-2026-68524.yaml",
       "upstream/http/default-logins/ofbiz/ofbiz-default-login.yaml",
       "upstream/http/technologies/apache/apache-ofbiz-detect.yaml",
       "upstream/http/vulnerabilities/apache/apache-ofbiz-log4j-rce.yaml"
@@ -56005,6 +56018,7 @@
       "upstream/http/cves/2023/CVE-2023-52163.yaml",
       "upstream/http/cves/2023/CVE-2023-52251.yaml",
       "upstream/http/cves/2023/CVE-2023-5360.yaml",
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-5822.yaml",
       "upstream/http/cves/2023/CVE-2023-6018.yaml",
       "upstream/http/cves/2023/CVE-2023-6019.yaml",
@@ -56359,6 +56373,7 @@
       "upstream/http/cves/2026/CVE-2026-6433.yaml",
       "upstream/http/cves/2026/CVE-2026-64638.yaml",
       "upstream/http/cves/2026/CVE-2026-67208.yaml",
+      "upstream/http/cves/2026/CVE-2026-68524.yaml",
       "upstream/http/cves/2026/CVE-2026-6875.yaml",
       "upstream/http/cves/2026/CVE-2026-69251.yaml",
       "upstream/http/cves/2026/CVE-2026-72529.yaml",
@@ -56502,7 +56517,6 @@
       "upstream/http/vulnerabilities/other/natshell-rce.yaml",
       "upstream/http/vulnerabilities/other/newcapec-rce.yaml",
       "upstream/http/vulnerabilities/other/nginx-webui-rce.yaml",
-      "upstream/http/vulnerabilities/other/nginxwebui-runcmd-rce.yaml",
       "upstream/http/vulnerabilities/other/nuuo-unauth-rce.yaml",
       "upstream/http/vulnerabilities/other/okta-log4j-rce.yaml",
       "upstream/http/vulnerabilities/other/opennms-log4j-rce.yaml",
@@ -66247,6 +66261,7 @@
       "upstream/http/cves/2019/CVE-2019-10717.yaml",
       "upstream/http/cves/2020/CVE-2020-12447.yaml",
       "upstream/http/cves/2020/CVE-2020-12832.yaml",
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/cves/2020/CVE-2020-5410.yaml",
       "upstream/http/cves/2020/CVE-2020-6286.yaml",
       "upstream/http/cves/2021/CVE-2021-23263.yaml",
@@ -67096,6 +67111,7 @@
       "upstream/http/cves/2023/CVE-2023-5204.yaml",
       "upstream/http/cves/2023/CVE-2023-5360.yaml",
       "upstream/http/cves/2023/CVE-2023-54335.yaml",
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-5652.yaml",
       "upstream/http/cves/2023/CVE-2023-5822.yaml",
       "upstream/http/cves/2023/CVE-2023-5830.yaml",
@@ -69176,6 +69192,7 @@
       "upstream/http/cves/2020/CVE-2020-22208.yaml",
       "upstream/http/cves/2020/CVE-2020-22209.yaml",
       "upstream/http/cves/2020/CVE-2020-22211.yaml",
+      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/cves/2020/CVE-2020-23575.yaml",
       "upstream/http/cves/2020/CVE-2020-23814.yaml",
       "upstream/http/cves/2020/CVE-2020-23972.yaml",
@@ -69188,6 +69205,7 @@
       "upstream/http/cves/2020/CVE-2020-2551.yaml",
       "upstream/http/cves/2020/CVE-2020-25540.yaml",
       "upstream/http/cves/2020/CVE-2020-26073.yaml",
+      "upstream/http/cves/2020/CVE-2020-26217.yaml",
       "upstream/http/cves/2020/CVE-2020-26836.yaml",
       "upstream/http/cves/2020/CVE-2020-26876.yaml",
       "upstream/http/cves/2020/CVE-2020-26879.yaml",
@@ -69978,6 +69996,7 @@
       "upstream/http/cves/2023/CVE-2023-52251.yaml",
       "upstream/http/cves/2023/CVE-2023-5360.yaml",
       "upstream/http/cves/2023/CVE-2023-54391.yaml",
+      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-5559.yaml",
       "upstream/http/cves/2023/CVE-2023-5815.yaml",
       "upstream/http/cves/2023/CVE-2023-5822.yaml",
@@ -77567,7 +77586,6 @@
       "upstream/http/vulnerabilities/other/nginx-merge-slashes-path-traversal.yaml",
       "upstream/http/vulnerabilities/other/nginx-module-vts-xss.yaml",
       "upstream/http/vulnerabilities/other/nginx-webui-rce.yaml",
-      "upstream/http/vulnerabilities/other/nginxwebui-runcmd-rce.yaml",
       "upstream/http/vulnerabilities/other/ns-asg-file-read.yaml",
       "upstream/http/vulnerabilities/other/nsfocus-auth-bypass.yaml",
       "upstream/http/vulnerabilities/other/nsfocus-lfi.yaml",

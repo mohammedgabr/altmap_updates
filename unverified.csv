@@ -1168,6 +1168,7 @@ CVE-2020-22208,http/cves/2020/CVE-2020-22208.yaml
 CVE-2020-22209,http/cves/2020/CVE-2020-22209.yaml
 CVE-2020-22210,http/cves/2020/CVE-2020-22210.yaml
 CVE-2020-22211,http/cves/2020/CVE-2020-22211.yaml
+CVE-2020-22623,http/cves/2020/CVE-2020-22623.yaml
 CVE-2020-22840,http/cves/2020/CVE-2020-22840.yaml
 CVE-2020-23015,http/cves/2020/CVE-2020-23015.yaml
 CVE-2020-23517,http/cves/2020/CVE-2020-23517.yaml
@@ -2978,6 +2979,7 @@ CVE-2023-5360,http/cves/2023/CVE-2023-5360.yaml
 CVE-2023-5375,http/cves/2023/CVE-2023-5375.yaml
 CVE-2023-54335,http/cves/2023/CVE-2023-54335.yaml
 CVE-2023-54391,http/cves/2023/CVE-2023-54391.yaml
+CVE-2023-54419,http/cves/2023/CVE-2023-54419.yaml
 CVE-2023-5556,http/cves/2023/CVE-2023-5556.yaml
 CVE-2023-5558,http/cves/2023/CVE-2023-5558.yaml
 CVE-2023-5559,http/cves/2023/CVE-2023-5559.yaml
@@ -4775,6 +4777,7 @@ CVE-2026-6639,http/cves/2026/CVE-2026-6639.yaml
 CVE-2026-66914,http/cves/2026/CVE-2026-66914.yaml
 CVE-2026-67208,http/cves/2026/CVE-2026-67208.yaml
 CVE-2026-6826,http/cves/2026/CVE-2026-6826.yaml
+CVE-2026-68524,http/cves/2026/CVE-2026-68524.yaml
 CVE-2026-6854,http/cves/2026/CVE-2026-6854.yaml
 CVE-2026-6875,http/cves/2026/CVE-2026-6875.yaml
 CVE-2026-69083,http/cves/2026/CVE-2026-69083.yaml
@@ -11736,7 +11739,6 @@ nextjs-redirect,http/vulnerabilities/other/nextjs-redirect.yaml
 nginx-merge-slashes-path-traversal,http/vulnerabilities/other/nginx-merge-slashes-path-traversal.yaml
 nginx-module-vts-xss,http/vulnerabilities/other/nginx-module-vts-xss.yaml
 nginx-webui-rce,http/vulnerabilities/other/nginx-webui-rce.yaml
-nginxwebui-runcmd-rce,http/vulnerabilities/other/nginxwebui-runcmd-rce.yaml
 nsasg-arbitrary-file-read,http/vulnerabilities/other/ns-asg-file-read.yaml
 nsfocus-auth-bypass,http/vulnerabilities/other/nsfocus-auth-bypass.yaml
 nsfocus-lfi,http/vulnerabilities/other/nsfocus-lfi.yaml
