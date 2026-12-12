@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:17:07Z",
+  "generated_at": "2026-12-12T13:23:26Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -37937,7 +37937,6 @@
       "upstream/http/cves/2020/CVE-2020-17519.yaml",
       "upstream/http/cves/2020/CVE-2020-17530.yaml",
       "upstream/http/cves/2020/CVE-2020-1956.yaml",
-      "upstream/http/cves/2020/CVE-2020-22623.yaml",
       "upstream/http/cves/2020/CVE-2020-25078.yaml",
       "upstream/http/cves/2020/CVE-2020-25213.yaml",
       "upstream/http/cves/2020/CVE-2020-25223.yaml",
@@ -38115,7 +38114,6 @@
       "upstream/http/cves/2023/CVE-2023-49103.yaml",
       "upstream/http/cves/2023/CVE-2023-4966.yaml",
       "upstream/http/cves/2023/CVE-2023-52163.yaml",
-      "upstream/http/cves/2023/CVE-2023-54419.yaml",
       "upstream/http/cves/2023/CVE-2023-6549.yaml",
       "upstream/http/cves/2023/CVE-2023-7028.yaml",
       "upstream/http/cves/2024/CVE-2024-0012.yaml",
@@ -69397,6 +69395,7 @@
       "upstream/http/cves/2021/CVE-2021-27670.yaml",
       "upstream/http/cves/2021/CVE-2021-27850.yaml",
       "upstream/http/cves/2021/CVE-2021-27856.yaml",
+      "upstream/http/cves/2021/CVE-2021-27905.yaml",
       "upstream/http/cves/2021/CVE-2021-27931.yaml",
       "upstream/http/cves/2021/CVE-2021-27964.yaml",
       "upstream/http/cves/2021/CVE-2021-28149.yaml",
