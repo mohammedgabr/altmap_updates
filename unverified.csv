@@ -4075,6 +4075,7 @@ CVE-2025-6389,http/cves/2025/CVE-2025-6389.yaml
 CVE-2025-6403,http/cves/2025/CVE-2025-6403.yaml
 CVE-2025-64095,http/cves/2025/CVE-2025-64095.yaml
 CVE-2025-64163,http/cves/2025/CVE-2025-64163.yaml
+CVE-2025-64164,http/cves/2025/CVE-2025-64164.yaml
 CVE-2025-64179,http/cves/2025/CVE-2025-64179.yaml
 CVE-2025-64328,http/cves/2025/CVE-2025-64328.yaml
 CVE-2025-64446,http/cves/2025/CVE-2025-64446.yaml
@@ -4301,6 +4302,7 @@ CVE-2026-1314,http/cves/2026/CVE-2026-1314.yaml
 CVE-2026-13147,http/cves/2026/CVE-2026-13147.yaml
 CVE-2026-13153,http/cves/2026/CVE-2026-13153.yaml
 CVE-2026-131720,http/cves/2026/CVE-2026-131720.yaml
+CVE-2026-132165,http/cves/2026/CVE-2026-132165.yaml
 CVE-2026-133335,http/cves/2026/CVE-2026-133335.yaml
 CVE-2026-133469,http/cves/2026/CVE-2026-133469.yaml
 CVE-2026-133968,http/cves/2026/CVE-2026-133968.yaml
@@ -4423,6 +4425,7 @@ CVE-2026-24898,http/cves/2026/CVE-2026-24898.yaml
 CVE-2026-25123,http/cves/2026/CVE-2026-25123.yaml
 CVE-2026-25231,http/cves/2026/CVE-2026-25231.yaml
 CVE-2026-25242,http/cves/2026/CVE-2026-25242.yaml
+CVE-2026-25253,http/cves/2026/CVE-2026-25253.yaml
 CVE-2026-25505,http/cves/2026/CVE-2026-25505.yaml
 CVE-2026-25512,http/cves/2026/CVE-2026-25512.yaml
 CVE-2026-25527,http/cves/2026/CVE-2026-25527.yaml
@@ -4749,6 +4752,7 @@ CVE-2026-57219,http/cves/2026/CVE-2026-57219.yaml
 CVE-2026-57573,http/cves/2026/CVE-2026-57573.yaml
 CVE-2026-57582,http/cves/2026/CVE-2026-57582.yaml
 CVE-2026-57827,http/cves/2026/CVE-2026-57827.yaml
+CVE-2026-58115,http/cves/2026/CVE-2026-58115.yaml
 CVE-2026-58123,http/cves/2026/CVE-2026-58123.yaml
 CVE-2026-58138,http/cves/2026/CVE-2026-58138.yaml
 CVE-2026-58191,http/cves/2026/CVE-2026-58191.yaml
@@ -4871,6 +4875,7 @@ CVE-2026-8236,http/cves/2026/CVE-2026-8236.yaml
 CVE-2026-8237,http/cves/2026/CVE-2026-8237.yaml
 CVE-2026-82456,http/cves/2026/CVE-2026-82456.yaml
 CVE-2026-82901,http/cves/2026/CVE-2026-82901.yaml
+CVE-2026-83529,http/cves/2026/CVE-2026-83529.yaml
 CVE-2026-83560,http/cves/2026/CVE-2026-83560.yaml
 CVE-2026-8383,http/cves/2026/CVE-2026-8383.yaml
 CVE-2026-8385,http/cves/2026/CVE-2026-8385.yaml
@@ -5149,6 +5154,7 @@ molgenis-default-login,http/default-logins/molgenis/molgenis-default-login.yaml
 nacos-default-login,http/default-logins/nacos/nacos-default-login.yaml
 nagios-default-login,http/default-logins/nagios/nagios-default-login.yaml
 nagiosxi-default-login,http/default-logins/nagios/nagiosxi-default-login.yaml
+nanomq-default-login,http/default-logins/nanomq/nanomq-default-login.yaml
 net-vision-default-login,http/default-logins/net-vision/net-vision-default-login.yaml
 netbox-default-login,http/default-logins/netbox/netbox-default-login.yaml
 netdisco-default-login,http/default-logins/netdisco/netdisco-default-login.yaml
@@ -5283,6 +5289,7 @@ webmethod-integration-default-login,http/default-logins/webmethod/webmethod-inte
 webmin-default-login,http/default-logins/webmin-default-login.yaml
 wifisky-default-login,http/default-logins/wifisky/wifisky-default-login.yaml
 wildfly-default-login,http/default-logins/wildfly/wildfly-default-login.yaml
+windmill-default-login,http/default-logins/windmill/windmill-default-login.yaml
 wso2-default-login,http/default-logins/wso2/wso2-default-login.yaml
 xen-orchestra-default-login,http/default-logins/xen-orchestra/xen-orchestra-default-login.yaml
 xerox-altalink-default-login,http/default-logins/xerox/xerox-altalink-default-login.yaml
@@ -5855,6 +5862,7 @@ gitlab-detect,http/exposed-panels/gitlab-detect.yaml
 gitlab-explore,http/exposed-panels/gitlab-explore.yaml
 gitlab-saml,http/exposed-panels/gitlab-saml.yaml
 gladinet-centrestack-panel,http/exposed-panels/gladinet-centrestack-panel.yaml
+glance-dashboard-panel,http/exposed-panels/glance-dashboard-panel.yaml
 globalprotect-panel,http/exposed-panels/globalprotect-panel.yaml
 glowroot-panel,http/exposed-panels/glowroot-panel.yaml
 glpi-project_glpi,http/exposed-panels/glpi-panel.yaml
@@ -7849,6 +7857,7 @@ argo-workflows-unauth,http/misconfiguration/argo-workflows-unauth.yaml
 ariang-debug-console,http/misconfiguration/ariang-debug-console.yaml
 artifactory-anonymous-deploy,http/misconfiguration/artifactory-anonymous-deploy.yaml
 aspx-debug-mode,http/misconfiguration/aspx-debug-mode.yaml
+asynqmon-unauthenticated-access,http/misconfiguration/asynqmon-unauthenticated-access.yaml
 atlantis-dashboard,http/misconfiguration/atlantis-dashboard.yaml
 atlassian-bamboo-build,http/misconfiguration/atlassian-bamboo-build.yaml
 aws-ec2-status,http/misconfiguration/aws/aws-ec2-status.yaml
@@ -7871,6 +7880,7 @@ bravia-signage,http/misconfiguration/bravia-signage.yaml
 brickcom-camera-unauth-snapshot,http/misconfiguration/brickcom-camera-unauth-snapshot.yaml
 browserconfig-xml,http/misconfiguration/browserconfig-xml.yaml
 browserless-debugger,http/misconfiguration/browserless-debugger.yaml
+buildbot-unauth,http/misconfiguration/buildbot-unauth.yaml
 buildpath-file-disclosure,http/misconfiguration/buildpath-file-disclosure.yaml
 cacti-fpd,http/misconfiguration/cacti-fpd.yaml
 cacti-guest-access-enabled,http/misconfiguration/cacti-guest-access-enabled.yaml
@@ -7884,6 +7894,7 @@ chainlit-unauth-access,http/misconfiguration/chainlit-unauth-access.yaml
 changedetection-unauth,http/misconfiguration/changedetection-unauth.yaml
 chatgpt-web-unauth,http/misconfiguration/chatgpt-web-unauth.yaml
 chroma-db-unauth,http/misconfiguration/chroma-db-unauth.yaml
+chronograf-unauth,http/misconfiguration/chronograf-unauth.yaml
 clickhouse-unauth-api,http/misconfiguration/clickhouse-unauth-api.yaml
 clockwork-dashboard-exposure,http/misconfiguration/clockwork-dashboard-exposure.yaml
 cloud-metadata,http/misconfiguration/cloud-metadata.yaml
@@ -8660,6 +8671,7 @@ unauthorized-puppet-node-manager,http/misconfiguration/unauthorized-puppet-node-
 unigui-server-monitor-exposure,http/misconfiguration/unigui-server-monitor-exposure.yaml
 unity-catalog-unauth,http/misconfiguration/unity-catalog-unauth.yaml
 untangle-admin-setup,http/misconfiguration/untangle-admin-setup.yaml
+updog-unauth,http/misconfiguration/updog-unauth.yaml
 ups-status,http/misconfiguration/ups-status.yaml
 v2x-control,http/misconfiguration/v2x-control.yaml
 vercel-source-exposure,http/misconfiguration/vercel-source-exposure.yaml
