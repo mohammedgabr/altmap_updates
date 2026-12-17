@@ -1335,6 +1335,7 @@ CVE-2020-8657,http/cves/2020/CVE-2020-8657.yaml
 CVE-2020-8771,http/cves/2020/CVE-2020-8771.yaml
 CVE-2020-8772,http/cves/2020/CVE-2020-8772.yaml
 CVE-2020-8813,http/cves/2020/CVE-2020-8813.yaml
+CVE-2020-8816,http/cves/2020/CVE-2020-8816.yaml
 CVE-2020-8982,http/cves/2020/CVE-2020-8982.yaml
 CVE-2020-9036,http/cves/2020/CVE-2020-9036.yaml
 CVE-2020-9039,http/cves/2020/CVE-2020-9039.yaml
@@ -2749,6 +2750,7 @@ CVE-2023-35161,http/cves/2023/CVE-2023-35161.yaml
 CVE-2023-35162,http/cves/2023/CVE-2023-35162.yaml
 CVE-2023-3519,http/cves/2023/CVE-2023-3519.yaml
 CVE-2023-3521,http/cves/2023/CVE-2023-3521.yaml
+CVE-2023-3533,http/cves/2023/CVE-2023-3533.yaml
 CVE-2023-35708,http/cves/2023/CVE-2023-35708.yaml
 CVE-2023-3578,http/cves/2023/CVE-2023-3578.yaml
 CVE-2023-35813,http/cves/2023/CVE-2023-35813.yaml
@@ -4273,6 +4275,7 @@ CVE-2026-125812,http/cves/2026/CVE-2026-125812.yaml
 CVE-2026-12583,http/cves/2026/CVE-2026-12583.yaml
 CVE-2026-12592,http/cves/2026/CVE-2026-12592.yaml
 CVE-2026-12609,http/cves/2026/CVE-2026-12609.yaml
+CVE-2026-126380,http/cves/2026/CVE-2026-126380.yaml
 CVE-2026-126752,http/cves/2026/CVE-2026-126752.yaml
 CVE-2026-126997,http/cves/2026/CVE-2026-126997.yaml
 CVE-2026-12741,http/cves/2026/CVE-2026-12741.yaml
@@ -4868,6 +4871,7 @@ CVE-2026-81199,http/cves/2026/CVE-2026-81199.yaml
 CVE-2026-81578,http/cves/2026/CVE-2026-81578.yaml
 CVE-2026-81648,http/cves/2026/CVE-2026-81648.yaml
 CVE-2026-8181,http/cves/2026/CVE-2026-8181.yaml
+CVE-2026-8206,http/cves/2026/CVE-2026-8206.yaml
 CVE-2026-82186,http/cves/2026/CVE-2026-82186.yaml
 CVE-2026-82222,http/cves/2026/CVE-2026-82222.yaml
 CVE-2026-82329,http/cves/2026/CVE-2026-82329.yaml
@@ -5062,6 +5066,7 @@ erpnext-default-login,http/default-logins/erp/erpnext-default-login.yaml
 esafenet-cdg-default-login,http/default-logins/esafenet-cdg-default-login.yaml
 espocrm-default-login,http/default-logins/espocrm/espocrm-default-login.yaml
 etl3100-default-login,http/default-logins/eurotel/etl3100-default-login.yaml
+eventstoredb-default-login,http/default-logins/eventstoredb-default-login.yaml
 exacqvision-default-login,http/default-logins/exacqvision/exacqvision-default-login.yaml
 feiyuxing-default-login,http/default-logins/feiyuxing/feiyuxing-default-login.yaml
 filegator-default-login,http/default-logins/filegator/filegator-default-login.yaml
@@ -5163,6 +5168,7 @@ netsus-default-login,http/default-logins/netsus/netsus-default-login.yaml
 next-terminal-default-login,http/default-logins/next-terminal/next-terminal-default-login.yaml
 nexus-default-login,http/default-logins/nexus/nexus-default-login.yaml
 nginx-proxy-manager-default-login,http/default-logins/nginx/nginx-proxy-manager-default-login.yaml
+nightingale-default-login,http/default-logins/nightingale-default-login.yaml
 nocobase-default-login,http/default-logins/nocobase/nocobase-default-login.yaml
 nodered-default-login,http/default-logins/node-red/nodered-default-login.yaml
 nps-default-login,http/default-logins/nps/nps-default-login.yaml
@@ -5177,6 +5183,7 @@ ocs-inventory-default-login,http/default-logins/ocs-inventory/ocs-inventory-defa
 octobercms-default-login,http/default-logins/octobercms/octobercms-default-login.yaml
 ofbiz-default-login,http/default-logins/ofbiz/ofbiz-default-login.yaml
 one-api-default-login,http/default-logins/one-api/one-api-default-login.yaml
+opencms-default-login,http/default-logins/opencms/opencms-default-login.yaml
 openemr-default-login,http/default-logins/openemr/openemr-default-login.yaml
 openkm-default-login,http/default-logins/openkm/openkm-default-login.yaml
 openlitespeed-default-login,http/default-logins/openlitespeed/openlitespeed-default-login.yaml
@@ -5272,6 +5279,7 @@ tplink-r470t-default-login,http/default-logins/tplink/tplink-r470t-default-login
 tplink-wR940n-default-login,http/default-logins/tplink/tplink-wR940n-default-login.yaml
 traggo-default-login,http/default-logins/traggo-default-login.yaml
 trassir-default-login,http/default-logins/trassir/trassir-default-login.yaml
+tyk-gateway-default-secret,http/default-logins/tyk-gateway-default-secret.yaml
 umami-default-login,http/default-logins/umami/umami-default-login.yaml
 unify-hipath-default-login,http/default-logins/unify/unify-hipath-default-login.yaml
 versa-default-login,http/default-logins/versa/versa-default-login.yaml
@@ -8171,6 +8179,7 @@ mattermost-installer,http/misconfiguration/installer/mattermost-installer.yaml
 mautic-installer,http/misconfiguration/installer/mautic-installer.yaml
 mcloud-installer,http/misconfiguration/installer/mcloud-installer.yaml
 mediawiki-installer,http/misconfiguration/installer/mediawiki-installer.yaml
+memos-installer,http/misconfiguration/installer/memos-installer.yaml
 metabase-installer-exposure,http/misconfiguration/installer/metabase-installer-exposure.yaml
 metaview-explorer-installer,http/misconfiguration/installer/metaview-explorer-installer.yaml
 microweber-install,http/misconfiguration/installer/microweber-install.yaml
@@ -8418,6 +8427,7 @@ ollama-improper-authorization,http/misconfiguration/ollama-improper-authorizatio
 oneinstack-control-center,http/misconfiguration/oneinstack-control-center.yaml
 openbmcs-secret-disclosure,http/misconfiguration/openbmcs/openbmcs-secret-disclosure.yaml
 openbmcs-ssrf,http/misconfiguration/openbmcs/openbmcs-ssrf.yaml
+openhab-unauth,http/misconfiguration/openhab-unauth.yaml
 opennms-dashboard-exposure,http/misconfiguration/opennms-dashboard-exposure.yaml
 opensearch-dashboard-unauth,http/misconfiguration/opensearch-dashboard-unauth.yaml
 openstack-config,http/misconfiguration/openstack-config.yaml
@@ -10820,6 +10830,7 @@ utility-service-detect,http/technologies/utility-service-detect.yaml
 vaadin-detect,http/technologies/vaadin-detect.yaml
 vbulletin-detect,http/technologies/vbulletin-detect.yaml
 vendure-detect,http/technologies/vendure-detect.yaml
+verdaccio-detect,http/technologies/verdaccio-detect.yaml
 versa-analytics-server,http/technologies/versa/versa-analytics-server.yaml
 versa-director-api,http/technologies/versa/versa-director-api.yaml
 versa-networks-detect,http/technologies/versa/versa-networks-detect.yaml
