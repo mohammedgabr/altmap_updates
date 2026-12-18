@@ -1882,6 +1882,7 @@ CVE-2021-45420,http/cves/2021/CVE-2021-45420.yaml
 CVE-2021-45422,http/cves/2021/CVE-2021-45422.yaml
 CVE-2021-45428,http/cves/2021/CVE-2021-45428.yaml
 CVE-2021-45467,http/cves/2021/CVE-2021-45467.yaml
+CVE-2021-45788,http/cves/2021/CVE-2021-45788.yaml
 CVE-2021-45793,http/cves/2021/CVE-2021-45793.yaml
 CVE-2021-45811,http/cves/2021/CVE-2021-45811.yaml
 CVE-2021-45967,http/cves/2021/CVE-2021-45967.yaml
@@ -4191,6 +4192,7 @@ CVE-2026-110796,http/cves/2026/CVE-2026-110796.yaml
 CVE-2026-111057,http/cves/2026/CVE-2026-111057.yaml
 CVE-2026-1115,http/cves/2026/CVE-2026-1115.yaml
 CVE-2026-111925,http/cves/2026/CVE-2026-111925.yaml
+CVE-2026-111975,http/cves/2026/CVE-2026-111975.yaml
 CVE-2026-112244,http/cves/2026/CVE-2026-112244.yaml
 CVE-2026-112866,http/cves/2026/CVE-2026-112866.yaml
 CVE-2026-112947,http/cves/2026/CVE-2026-112947.yaml
@@ -4318,16 +4320,19 @@ CVE-2026-136152,http/cves/2026/CVE-2026-136152.yaml
 CVE-2026-136716,http/cves/2026/CVE-2026-136716.yaml
 CVE-2026-1368,http/cves/2026/CVE-2026-1368.yaml
 CVE-2026-136858,http/cves/2026/CVE-2026-136858.yaml
+CVE-2026-137189,http/cves/2026/CVE-2026-137189.yaml
 CVE-2026-13731,http/cves/2026/CVE-2026-13731.yaml
 CVE-2026-140097,http/cves/2026/CVE-2026-140097.yaml
 CVE-2026-140098,http/cves/2026/CVE-2026-140098.yaml
 CVE-2026-140348,http/cves/2026/CVE-2026-140348.yaml
 CVE-2026-1405,http/cves/2026/CVE-2026-1405.yaml
 CVE-2026-142119,http/cves/2026/CVE-2026-142119.yaml
+CVE-2026-142383,http/cves/2026/CVE-2026-142383.yaml
 CVE-2026-142640,http/cves/2026/CVE-2026-142640.yaml
 CVE-2026-142748,http/cves/2026/CVE-2026-142748.yaml
 CVE-2026-14483,http/cves/2026/CVE-2026-14483.yaml
 CVE-2026-14491,http/cves/2026/CVE-2026-14491.yaml
+CVE-2026-145179,http/cves/2026/CVE-2026-145179.yaml
 CVE-2026-14554,http/cves/2026/CVE-2026-14554.yaml
 CVE-2026-146603,http/cves/2026/CVE-2026-146603.yaml
 CVE-2026-146604,http/cves/2026/CVE-2026-146604.yaml
@@ -4899,6 +4904,7 @@ CVE-2026-86242,http/cves/2026/CVE-2026-86242.yaml
 CVE-2026-86426,http/cves/2026/CVE-2026-86426.yaml
 CVE-2026-86538,http/cves/2026/CVE-2026-86538.yaml
 CVE-2026-8679,http/cves/2026/CVE-2026-8679.yaml
+CVE-2026-86934,http/cves/2026/CVE-2026-86934.yaml
 CVE-2026-8713,http/cves/2026/CVE-2026-8713.yaml
 CVE-2026-8732,http/cves/2026/CVE-2026-8732.yaml
 CVE-2026-87820,http/cves/2026/CVE-2026-87820.yaml
@@ -4936,6 +4942,7 @@ CVE-2026-93616,http/cves/2026/CVE-2026-93616.yaml
 CVE-2026-93674,http/cves/2026/CVE-2026-93674.yaml
 CVE-2026-93680,http/cves/2026/CVE-2026-93680.yaml
 CVE-2026-94169,http/cves/2026/CVE-2026-94169.yaml
+CVE-2026-94503,http/cves/2026/CVE-2026-94503.yaml
 CVE-2026-9506,http/cves/2026/CVE-2026-9506.yaml
 CVE-2026-9586,http/cves/2026/CVE-2026-9586.yaml
 CVE-2026-96652,http/cves/2026/CVE-2026-96652.yaml
@@ -7841,8 +7848,10 @@ anythingllm-default-jwt-admin,http/misconfiguration/anythingllm-default-jwt-admi
 apache-couchdb-unauth,http/misconfiguration/apache/apache-couchdb-unauth.yaml
 apache-filename-enum,http/misconfiguration/apache/apache-filename-enum.yaml
 apache-hbase-unauth,http/misconfiguration/apache/apache-hbase-unauth.yaml
+apache-hugegraph-unauth,http/misconfiguration/apache/apache-hugegraph-unauth.yaml
 apache-mod-negotiation-listing,http/misconfiguration/apache/apache-mod-negotiation-listing.yaml
 apache-nifi-unauth,http/misconfiguration/apache/apache-nifi-unauth.yaml
+apache-pulsar-unauth,http/misconfiguration/apache/apache-pulsar-unauth.yaml
 apache-server-status-localhost,http/misconfiguration/apache/apache-server-status-localhost.yaml
 apache-server-status,http/misconfiguration/apache/apache-server-status.yaml
 apache-skywalking-dashboard,http/misconfiguration/apache/apache-skywalking-dashboard.yaml
@@ -8066,17 +8075,21 @@ ingress-nginx-valid-admission,http/misconfiguration/ingress-nginx-valid-admissio
 unauth-innovatrics-smartface-panel,http/misconfiguration/innovatrics-smartface-panel.yaml
 3cx-installer,http/misconfiguration/installer/3cx-installer.yaml
 activecollab-installer,http/misconfiguration/installer/activecollab-installer.yaml
+actual-budget-installer,http/misconfiguration/installer/actual-budget-installer.yaml
 acunetix-360-installer,http/misconfiguration/installer/acunetix-360-installer.yaml
 adguard-installer,http/misconfiguration/installer/adguard-installer.yaml
 akeeba-installer,http/misconfiguration/installer/akeeba-installer.yaml
 alma-installer,http/misconfiguration/installer/alma-installer.yaml
 ampache-music-installer,http/misconfiguration/installer/ampache-music-installer.yaml
+apache-answer-installer,http/misconfiguration/installer/apache-answer-installer.yaml
 atlassian-bamboo-setup,http/misconfiguration/installer/atlassian-bamboo-setup-wizard.yaml
 audiobookshelf-installer,http/misconfiguration/installer/audiobookshelf-installer.yaml
+authentik-installer,http/misconfiguration/installer/authentik-installer.yaml
 avideo-install,http/misconfiguration/installer/avideo-install.yaml
 azuracast-installer,http/misconfiguration/installer/azuracast-installer.yaml
 bagisto-installer,http/misconfiguration/installer/bagisto-installer.yaml
 basercms-install,http/misconfiguration/installer/basercms-install.yaml
+baserow-installer,http/misconfiguration/installer/baserow-installer.yaml
 beszel-unfinished-installation,http/misconfiguration/installer/beszel-unfinished-installation.yaml
 bigant-db-install,http/misconfiguration/installer/bigant-db-install.yaml
 binom-installer,http/misconfiguration/installer/binom-installer.yaml
@@ -8094,6 +8107,7 @@ clipbucket-installer,http/misconfiguration/installer/clipbucket-installer.yaml
 cloudcenter-installer,http/misconfiguration/installer/cloudcenter-installer.yaml
 cms-made-simple-installer,http/misconfiguration/installer/cms-made-simple-installer.yaml
 codeigniter-installer,http/misconfiguration/installer/codeigniter-installer.yaml
+coder-installer,http/misconfiguration/installer/coder-installer.yaml
 combodo-itop-installer,http/misconfiguration/installer/combodo-itop-installer.yaml
 concrete-installer,http/misconfiguration/installer/concrete-installer.yaml
 concrete5-installer,http/misconfiguration/installer/concrete5-installer.yaml
@@ -8105,6 +8119,7 @@ ctrlpanel-installer,http/misconfiguration/installer/ctrlpanel-installer.yaml
 cube-105-install,http/misconfiguration/installer/cube-105-install.yaml
 cubebackup-setup-installer,http/misconfiguration/installer/cubebackup-setup-installer.yaml
 custom-xoops-installer,http/misconfiguration/installer/custom-xoops-installer.yaml
+dify-installer,http/misconfiguration/installer/dify-installer.yaml
 discourse-installer,http/misconfiguration/installer/discourse-installer.yaml
 dokploy-installer,http/misconfiguration/installer/dokploy-installer.yaml
 dokuwiki-installer,http/misconfiguration/installer/dokuwiki-installer.yaml
@@ -8147,6 +8162,7 @@ ibarn-installer,http/misconfiguration/installer/ibarn-installer.yaml
 icinga-installer,http/misconfiguration/installer/icinga-installer.yaml
 ictbroadcast-installer,http/misconfiguration/installer/ictbroadcast-installer.yaml
 ids-skills-installer,http/misconfiguration/installer/ids-skills-installer.yaml
+immich-installer,http/misconfiguration/installer/immich-installer.yaml
 impresspages-installer,http/misconfiguration/installer/impresspages-installer.yaml
 imprivata-installer,http/misconfiguration/installer/imprivata-installer.yaml
 indegy-sensor-installer,http/misconfiguration/installer/indegy-sensor-installer.yaml
@@ -8191,6 +8207,7 @@ moosocial-installer,http/misconfiguration/installer/moosocial-installer.yaml
 mosparo-install,http/misconfiguration/installer/mosparo-install.yaml
 mura-cms-setup-installer,http/misconfiguration/installer/mura-cms-setup-installer.yaml
 mybb-installer,http/misconfiguration/installer/mybb-installer.yaml
+n8n-installer,http/misconfiguration/installer/n8n-installer.yaml
 nagios-logserver-installer,http/misconfiguration/installer/nagios-logserver-installer.yaml
 nagiosxi-installer,http/misconfiguration/installer/nagiosxi-installer.yaml
 navidrome-admin-install,http/misconfiguration/installer/navidrome-admin-install.yaml
@@ -8259,6 +8276,7 @@ subrion-installer,http/misconfiguration/installer/subrion-installer.yaml
 sugarcrm-install,http/misconfiguration/installer/sugarcrm-install.yaml
 suitecrm-installer,http/misconfiguration/installer/suitecrm-installer.yaml
 sumowebtools-installer,http/misconfiguration/installer/sumowebtools-installer.yaml
+tandoor-installer,http/misconfiguration/installer/tandoor-installer.yaml
 tasmota-install,http/misconfiguration/installer/tasmota-install.yaml
 tastyigniter-installer,http/misconfiguration/installer/tastyigniter-installer.yaml
 tautulli-install,http/misconfiguration/installer/tautulli-install.yaml
@@ -10244,6 +10262,7 @@ excalidraw-detect,http/technologies/excalidraw-detect.yaml
 express-default-page,http/technologies/express-default-page.yaml
 expressionengine-detect,http/technologies/expressionengine-detect.yaml
 eyesofnetwork-detect,http/technologies/eyesofnetwork-detect.yaml
+f5-ai-guardrails-detect,http/technologies/f5-ai-guardrails-detect.yaml
 fanruanoa-detect,http/technologies/fanruanoa-detect.yaml
 fanruanoa2012-detect,http/technologies/fanruanoa2012-detect.yaml
 fastcgi-test-page,http/technologies/fastcgi-test-page.yaml
