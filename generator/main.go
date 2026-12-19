@@ -7,6 +7,7 @@ import (
 	"crypto/sha256"
 	"encoding/csv"
 	"encoding/json"
+	"flag"
 	"fmt"
 	"io"
 	"os"
@@ -63,6 +64,18 @@ type CVSEntry struct {
 }
 
 func main() {
+	notifyCount := flag.Int("notify", -1, "Send FCM notification for N new templates and exit")
+	flag.Parse()
+
+	if *notifyCount >= 0 {
+		if *notifyCount > 0 && os.Getenv("FIREBASE_SERVICE_ACCOUNT") != "" {
+			notifyFCM(*notifyCount)
+		} else {
+			fmt.Println("Skipping FCM notification (no new templates or missing FIREBASE_SERVICE_ACCOUNT).")
+		}
+		return
+	}
+
 	startTime := time.Now()
 
 	// Paths
@@ -74,11 +87,13 @@ func main() {
 	checksumPath := "../cves.json-checksum.txt"
 	tagsIndexPath := "../tags-index.json"
 
-	// 0. Store old checksum to compare later
+	// 0. Store old checksum and existing file paths before regenerating cves.json
 	oldChecksum := ""
 	if data, err := os.ReadFile(checksumPath); err == nil {
 		oldChecksum = strings.TrimSpace(string(data))
 	}
+	oldPaths := loadExistingPaths(cvesJsonPath)
+
 	verifiedRoot := "../altmap_verified"
 	changedVerifiedRoot := filepath.Join(verifiedRoot, "changed")
 	failedRoot := "../altmap_failed"
@@ -220,6 +235,14 @@ func main() {
 		return nil
 	})
 
+	// Count genuinely new template file paths compared to previous cves.json
+	newCount := 0
+	for _, entry := range cveEntries {
+		if !oldPaths[entry.FilePath] {
+			newCount++
+		}
+	}
+
 	// 4. Write cves.json (JSONLines format)
 	f, _ := os.Create(cvesJsonPath)
 	bw := bufio.NewWriter(f)
@@ -252,19 +275,43 @@ func main() {
 	tagsJson, _ := json.MarshalIndent(tagsOutput, "", "  ")
 	os.WriteFile(tagsIndexPath, tagsJson, 0644)
 
-	fmt.Printf("Done in %v. Processed %d templates.\n", time.Since(startTime), len(cveEntries))
+	fmt.Printf("Done in %v. Processed %d templates (%d new, checksum changed: %v).\n",
+		time.Since(startTime), len(cveEntries), newCount, oldChecksum != newChecksum)
 
-	// 10. Send Push Notification ONLY if there is a change
-	if os.Getenv("FIREBASE_SERVICE_ACCOUNT") != "" {
-		if oldChecksum != newChecksum {
-			notifyFCM()
-		} else {
-			fmt.Println("No changes detected. Skipping notification.")
+	// 10. Expose new_count to GitHub Actions so FCM notification runs ONLY after push & CDN purge
+	if outputPath := os.Getenv("GITHUB_OUTPUT"); outputPath != "" {
+		outFile, err := os.OpenFile(outputPath, os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0644)
+		if err != nil {
+			fmt.Printf("Warning: Failed to open GITHUB_OUTPUT (%s): %v\n", outputPath, err)
+			return
 		}
+		defer outFile.Close()
+		fmt.Fprintf(outFile, "new_count=%d\n", newCount)
 	}
 }
 
-func notifyFCM() {
+func loadExistingPaths(cvesJsonPath string) map[string]bool {
+	paths := make(map[string]bool)
+	f, err := os.Open(cvesJsonPath)
+	if err != nil {
+		return paths
+	}
+	defer f.Close()
+
+	scanner := bufio.NewScanner(f)
+	scanner.Buffer(make([]byte, 0, 64*1024), 4*1024*1024)
+	for scanner.Scan() {
+		var entry struct {
+			FilePath string `json:"file_path"`
+		}
+		if err := json.Unmarshal(scanner.Bytes(), &entry); err == nil && entry.FilePath != "" {
+			paths[entry.FilePath] = true
+		}
+	}
+	return paths
+}
+
+func notifyFCM(newCount int) {
 	ctx := context.Background()
 
 	// Read service account from environment variable (passed from GitHub Secrets)
@@ -282,11 +329,21 @@ func notifyFCM() {
 		return
 	}
 
+	body := fmt.Sprintf("%d new vulnerability templates are available. Open the app to update your local cache.", newCount)
+	if newCount == 1 {
+		body = "1 new vulnerability template is available. Open the app to update your local cache."
+	}
+
 	// Message to broadcast to all users subscribed to "security_updates"
 	message := &messaging.Message{
 		Notification: &messaging.Notification{
 			Title: "New Templates available!",
-			Body:  "The AltMap vulnerability database has been updated with new templates. Open the app to update your local cache.",
+			Body:  body,
+		},
+		Android: &messaging.AndroidConfig{
+			Notification: &messaging.AndroidNotification{
+				ChannelID: "altmap_updates_channel",
+			},
 		},
 		Topic: "security_updates",
 	}
