@@ -516,6 +516,7 @@ CVE-2017-15647,http/cves/2017/CVE-2017-15647.yaml
 CVE-2017-15715,http/cves/2017/CVE-2017-15715.yaml
 CVE-2017-15944,http/cves/2017/CVE-2017-15944.yaml
 CVE-2017-16562,http/cves/2017/CVE-2017-16562.yaml
+CVE-2017-16651,http/cves/2017/CVE-2017-16651.yaml
 CVE-2017-16806,http/cves/2017/CVE-2017-16806.yaml
 CVE-2017-16877,http/cves/2017/CVE-2017-16877.yaml
 CVE-2017-16894,http/cves/2017/CVE-2017-16894.yaml
@@ -815,6 +816,7 @@ CVE-2019-0221,http/cves/2019/CVE-2019-0221.yaml
 CVE-2019-0230,http/cves/2019/CVE-2019-0230.yaml
 CVE-2019-0232,http/cves/2019/CVE-2019-0232.yaml
 CVE-2019-1003000,http/cves/2019/CVE-2019-1003000.yaml
+CVE-2019-1003005,http/cves/2019/CVE-2019-1003005.yaml
 CVE-2019-1003030,http/cves/2019/CVE-2019-1003030.yaml
 CVE-2019-10068,http/cves/2019/CVE-2019-10068.yaml
 CVE-2019-10092,http/cves/2019/CVE-2019-10092.yaml
@@ -1511,6 +1513,7 @@ CVE-2021-24875,http/cves/2021/CVE-2021-24875.yaml
 CVE-2021-24876,http/cves/2021/CVE-2021-24876.yaml
 CVE-2021-24878,http/cves/2021/CVE-2021-24878.yaml
 CVE-2021-24891,http/cves/2021/CVE-2021-24891.yaml
+CVE-2021-24908,http/cves/2021/CVE-2021-24908.yaml
 CVE-2021-24910,http/cves/2021/CVE-2021-24910.yaml
 CVE-2021-24915,http/cves/2021/CVE-2021-24915.yaml
 CVE-2021-24916,http/cves/2021/CVE-2021-24916.yaml
@@ -2025,6 +2028,7 @@ CVE-2022-1398,http/cves/2022/CVE-2022-1398.yaml
 CVE-2022-1439,http/cves/2022/CVE-2022-1439.yaml
 CVE-2022-1442,http/cves/2022/CVE-2022-1442.yaml
 CVE-2022-1453,http/cves/2022/CVE-2022-1453.yaml
+CVE-2022-1547,http/cves/2022/CVE-2022-1547.yaml
 CVE-2022-1574,http/cves/2022/CVE-2022-1574.yaml
 CVE-2022-1580,http/cves/2022/CVE-2022-1580.yaml
 CVE-2022-1595,http/cves/2022/CVE-2022-1595.yaml
@@ -2984,6 +2988,7 @@ CVE-2023-5244,http/cves/2023/CVE-2023-5244.yaml
 CVE-2023-5360,http/cves/2023/CVE-2023-5360.yaml
 CVE-2023-5375,http/cves/2023/CVE-2023-5375.yaml
 CVE-2023-54335,http/cves/2023/CVE-2023-54335.yaml
+CVE-2023-54357,http/cves/2023/CVE-2023-54357.yaml
 CVE-2023-54391,http/cves/2023/CVE-2023-54391.yaml
 CVE-2023-54419,http/cves/2023/CVE-2023-54419.yaml
 CVE-2023-5556,http/cves/2023/CVE-2023-5556.yaml
@@ -3737,6 +3742,7 @@ CVE-2025-13528,http/cves/2025/CVE-2025-13528.yaml
 CVE-2025-1361,http/cves/2025/CVE-2025-1361.yaml
 CVE-2025-13652,http/cves/2025/CVE-2025-13652.yaml
 CVE-2025-13773,http/cves/2025/CVE-2025-13773.yaml
+CVE-2025-13780,http/cves/2025/CVE-2025-13780.yaml
 CVE-2025-13801,http/cves/2025/CVE-2025-13801.yaml
 CVE-2025-13877,http/cves/2025/CVE-2025-13877.yaml
 CVE-2025-13920,http/cves/2025/CVE-2025-13920.yaml
@@ -4194,6 +4200,7 @@ CVE-2026-1115,http/cves/2026/CVE-2026-1115.yaml
 CVE-2026-111925,http/cves/2026/CVE-2026-111925.yaml
 CVE-2026-111975,http/cves/2026/CVE-2026-111975.yaml
 CVE-2026-112244,http/cves/2026/CVE-2026-112244.yaml
+CVE-2026-112363,http/cves/2026/CVE-2026-112363.yaml
 CVE-2026-112866,http/cves/2026/CVE-2026-112866.yaml
 CVE-2026-112947,http/cves/2026/CVE-2026-112947.yaml
 CVE-2026-11387,http/cves/2026/CVE-2026-11387.yaml
@@ -4208,6 +4215,7 @@ CVE-2026-116006,http/cves/2026/CVE-2026-116006.yaml
 CVE-2026-116067,http/cves/2026/CVE-2026-116067.yaml
 CVE-2026-116069,http/cves/2026/CVE-2026-116069.yaml
 CVE-2026-116070,http/cves/2026/CVE-2026-116070.yaml
+CVE-2026-116165,http/cves/2026/CVE-2026-116165.yaml
 CVE-2026-116167,http/cves/2026/CVE-2026-116167.yaml
 CVE-2026-116192,http/cves/2026/CVE-2026-116192.yaml
 CVE-2026-116205,http/cves/2026/CVE-2026-116205.yaml
@@ -4230,6 +4238,7 @@ CVE-2026-118066,http/cves/2026/CVE-2026-118066.yaml
 CVE-2026-118168,http/cves/2026/CVE-2026-118168.yaml
 CVE-2026-118203,http/cves/2026/CVE-2026-118203.yaml
 CVE-2026-118267,http/cves/2026/CVE-2026-118267.yaml
+CVE-2026-118421,http/cves/2026/CVE-2026-118421.yaml
 CVE-2026-118423,http/cves/2026/CVE-2026-118423.yaml
 CVE-2026-118523,http/cves/2026/CVE-2026-118523.yaml
 CVE-2026-118539,http/cves/2026/CVE-2026-118539.yaml
@@ -4785,6 +4794,7 @@ CVE-2026-61426,http/cves/2026/CVE-2026-61426.yaml
 CVE-2026-61500,http/cves/2026/CVE-2026-61500.yaml
 CVE-2026-61511,http/cves/2026/CVE-2026-61511.yaml
 CVE-2026-61560,http/cves/2026/CVE-2026-61560.yaml
+CVE-2026-61689,http/cves/2026/CVE-2026-61689.yaml
 CVE-2026-61736,http/cves/2026/CVE-2026-61736.yaml
 CVE-2026-61740,http/cves/2026/CVE-2026-61740.yaml
 CVE-2026-61808,http/cves/2026/CVE-2026-61808.yaml
@@ -4859,6 +4869,7 @@ CVE-2026-77608,http/cves/2026/CVE-2026-77608.yaml
 CVE-2026-77610,http/cves/2026/CVE-2026-77610.yaml
 CVE-2026-77616,http/cves/2026/CVE-2026-77616.yaml
 CVE-2026-77770,http/cves/2026/CVE-2026-77770.yaml
+CVE-2026-77790,http/cves/2026/CVE-2026-77790.yaml
 CVE-2026-77806,http/cves/2026/CVE-2026-77806.yaml
 CVE-2026-7798,http/cves/2026/CVE-2026-7798.yaml
 CVE-2026-78006,http/cves/2026/CVE-2026-78006.yaml
@@ -5078,6 +5089,7 @@ exacqvision-default-login,http/default-logins/exacqvision/exacqvision-default-lo
 feiyuxing-default-login,http/default-logins/feiyuxing/feiyuxing-default-login.yaml
 filegator-default-login,http/default-logins/filegator/filegator-default-login.yaml
 fiware-keyrock-default-login,http/default-logins/fiware/fiware-keyrock-default-login.yaml
+flask-monitoringdashboard-default-login,http/default-logins/flask-monitoringdashboard-default-login.yaml
 flir-default-login,http/default-logins/flir/flir-default-login.yaml
 franklin-fueling-default-login,http/default-logins/franklin-fueling-default-login.yaml
 frappe-default-login,http/default-logins/frappe/frappe-default-login.yaml
@@ -7884,6 +7896,7 @@ aws-s3-explorer,http/misconfiguration/aws/aws-s3-explorer.yaml
 aws-xray-application,http/misconfiguration/aws/aws-xray-application.yaml
 awstats-listing,http/misconfiguration/aws/awstats-listing.yaml
 cdn-cache-poisoning,http/misconfiguration/aws/cdn-cache-poisoning.yaml
+backrest-unauth,http/misconfiguration/backrest-unauth.yaml
 baget-exposure,http/misconfiguration/baget-exposure.yaml
 bitbucket-auth-bypass,http/misconfiguration/bitbucket-auth-bypass.yaml
 bitbucket-public-repository,http/misconfiguration/bitbucket-public-repository.yaml
@@ -10075,6 +10088,7 @@ aws-bucket-service,http/technologies/aws/aws-bucket-service.yaml
 aws-cloudfront-service,http/technologies/aws/aws-cloudfront-service.yaml
 aws-detect,http/technologies/aws/aws-detect.yaml
 elastic-beanstalk-detect,http/technologies/aws-elastic-beanstalk-detect.yaml
+axonhub-detect,http/technologies/axonhub-detect.yaml
 azuracast-detect,http/technologies/azuracast-detect.yaml
 azure-kubernetes-service,http/technologies/azure-kubernetes-service.yaml
 b2b-builder-detect,http/technologies/b2b-builder-detect.yaml
@@ -10131,7 +10145,9 @@ citrix-xenmobile-version,http/technologies/citrix-xenmobile-version.yaml
 cityplus-detect,http/technologies/cityplus-detect.yaml
 ckan-detect,http/technologies/ckan-detect.yaml
 cleo-detect,http/technologies/cleo-detect.yaml
+cliproxyapi-detect,http/technologies/cliproxyapi-detect.yaml
 cloudbeaver-detect,http/technologies/cloudbeaver-detect.yaml
+cloudcli-ui-detect,http/technologies/cloudcli-ui-detect.yaml
 cloudflare-nginx-detect,http/technologies/cloudflare-nginx-detect.yaml
 cloudflare-speedtest,http/technologies/cloudflare-speedtest.yaml
 cloudfoundry-detect,http/technologies/cloudfoundry-detect.yaml
@@ -10299,6 +10315,7 @@ gabia-server-detect,http/technologies/gabia-server-detect.yaml
 galaxy-project-detect,http/technologies/galaxy-project-detect.yaml
 gameap-detect,http/technologies/gameap-detect.yaml
 gatus-detect,http/technologies/gatus-detect.yaml
+gemini-balance-detect,http/technologies/gemini-balance-detect.yaml
 geo-webserver-detect,http/technologies/geo-webserver-detect.yaml
 geonetwork-detect,http/technologies/geonetwork-detect.yaml
 geth-server-detect,http/technologies/geth-server-detect.yaml
@@ -10563,12 +10580,14 @@ monstracms-detect,http/technologies/monstracms-detect.yaml
 moveit-transfer-detect,http/technologies/moveit-transfer-detect.yaml
 mrtg-detect,http/technologies/mrtg-detect.yaml
 nacos-version,http/technologies/nacos-version.yaml
+nebula-gate-detect,http/technologies/nebula-gate-detect.yaml
 neo4j-neodash-detect,http/technologies/neo4j-neodash-detect.yaml
 neos-detect,http/technologies/neos-detect.yaml
 netbird-detect,http/technologies/netbird-detect.yaml
 nethermind-server-detect,http/technologies/nethermind-server-detect.yaml
 netmaker-detect,http/technologies/netmaker-detect.yaml
 netsweeper-webadmin-detect,http/technologies/netsweeper-webadmin-detect.yaml
+new-api-detect,http/technologies/new-api-detect.yaml
 newrelic-rum-detect,http/technologies/newrelic-rum-detect.yaml
 nextchat-detect,http/technologies/nextchat-detect.yaml
 nextcloud-detect,http/technologies/nextcloud-detect.yaml
@@ -10598,6 +10617,9 @@ oidc-detect,http/technologies/oidc-detect.yaml
 olivetti-crf-detect,http/technologies/olivetti-crf-detect.yaml
 omeka-s-detect,http/technologies/omeka-s-detect.yaml
 omni-commerce-connect-detect,http/technologies/omni-commerce-connect-detect.yaml
+omniroute-detect,http/technologies/omniroute-detect.yaml
+one-api-detect,http/technologies/one-api-detect.yaml
+one-hub-detect,http/technologies/one-hub-detect.yaml
 oneblog-detect,http/technologies/oneblog-detect.yaml
 open-journal-systems,http/technologies/open-journal-systems.yaml
 open-virtualization-manager-detect,http/technologies/open-virtualization-manager-detect.yaml
@@ -10656,6 +10678,7 @@ peertube-detect,http/technologies/peertube-detect.yaml
 pega-detect,http/technologies/pega-detect.yaml
 pelican-panel-detect,http/technologies/pelican-panel-detect.yaml
 pentagi-detect,http/technologies/pentagi-detect.yaml
+pentestagent-detect,http/technologies/pentestagent-detect.yaml
 peppermint-helpdesk-detect,http/technologies/peppermint-helpdesk-detect.yaml
 perses-detect,http/technologies/perses-detect.yaml
 pexip-detect,http/technologies/pexip-detect.yaml
@@ -10679,6 +10702,7 @@ plik-detect,http/technologies/plik-detect.yaml
 plone-cms-detect,http/technologies/plone-cms-detect.yaml
 pluxml-detect,http/technologies/pluxml-detect.yaml
 pocketbase-detect,http/technologies/pocketbase-detect.yaml
+pojun-detect,http/technologies/pojun-detect.yaml
 pomerium-detect,http/technologies/pomerium-detect.yaml
 portkey-ai-detect,http/technologies/portkey-ai-detect.yaml
 postal-detect,http/technologies/postal-detect.yaml
@@ -10712,6 +10736,7 @@ rasa-detect,http/technologies/rasa-detect.yaml
 raygun-rum-detect,http/technologies/raygun-rum-detect.yaml
 redamon-detect,http/technologies/redamon-detect.yaml
 redcap-detector,http/technologies/redcap-detector.yaml
+redcell-detect,http/technologies/redcell-detect.yaml
 redmine-cli-detect,http/technologies/redmine-cli-detect.yaml
 restate-detect,http/technologies/restate-detect.yaml
 restreamer-detect,http/technologies/restreamer-detect.yaml
@@ -10739,6 +10764,7 @@ sap-netweaver-webgui,http/technologies/sap/sap-netweaver-webgui.yaml
 sap-web-dispatcher-admin-portal,http/technologies/sap/sap-web-dispatcher-admin-portal.yaml
 sap-web-dispatcher-detection,http/technologies/sap/sap-web-dispatcher.yaml
 sap-spartacus-detect,http/technologies/sap-spartacus-detect.yaml
+sapper-v2-detect,http/technologies/sapper-v2-detect.yaml
 scada-lts-detect,http/technologies/scada-lts-detect.yaml
 sceditor-detect,http/technologies/sceditor-detect.yaml
 scopeweaver-detect,http/technologies/scopeweaver-detect.yaml
@@ -10795,6 +10821,7 @@ stirling-pdf-detect,http/technologies/stirling-pdf-detect.yaml
 strapi-cms-detect,http/technologies/strapi-cms-detect.yaml
 streamlit-detect,http/technologies/streamlit-detect.yaml
 strix-detect,http/technologies/strix-detect.yaml
+sub2api-detect,http/technologies/sub2api-detect.yaml
 subrion-cms-detect,http/technologies/subrion-cms-detect.yaml
 sucuri-firewall,http/technologies/sucuri-firewall.yaml
 sunshine-game-streaming-detect,http/technologies/sunshine-game-streaming-detect.yaml
@@ -11148,6 +11175,7 @@ xinference-detect,http/technologies/xinference-detect.yaml
 xwiki-detect,http/technologies/xwiki-detect.yaml
 yaade-detect,http/technologies/yaade-detect.yaml
 yapi-detect,http/technologies/yapi-detect.yaml
+ycode-detect,http/technologies/ycode-detect.yaml
 yeswiki-detect,http/technologies/yeswiki-detect.yaml
 ymhome-detect,http/technologies/ymhome-detect.yaml
 yourls-detect,http/technologies/yourls-detect.yaml
@@ -11955,6 +11983,7 @@ universal-media-xss,http/vulnerabilities/other/universal-media-xss.yaml
 ups-network-lfi,http/vulnerabilities/other/ups-network-lfi.yaml
 user-management-system-sqli,http/vulnerabilities/other/user-management-system-sqli.yaml
 vanguard-post-xss,http/vulnerabilities/other/vanguard-post-xss.yaml
+vates-sa-2026-062,http/vulnerabilities/other/vates-sa-2026-062.yaml
 viewlinc-crlf-injection,http/vulnerabilities/other/viewlinc-crlf-injection.yaml
 vlife-fastjson-rce,http/vulnerabilities/other/vlife-fastjson-rce.yaml
 vmware-siterecovery-log4j-rce,http/vulnerabilities/other/vmware-siterecovery-log4j-rce.yaml
