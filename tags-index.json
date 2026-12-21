@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:18:50Z",
+  "generated_at": "2026-12-21T03:40:59Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -3226,6 +3226,7 @@
       "upstream/http/cves/2026/CVE-2026-20896.yaml",
       "upstream/http/cves/2026/CVE-2026-21445.yaml",
       "upstream/http/cves/2026/CVE-2026-21891.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/cves/2026/CVE-2026-23550.yaml",
       "upstream/http/cves/2026/CVE-2026-23693.yaml",
       "upstream/http/cves/2026/CVE-2026-23760.yaml",
@@ -13381,6 +13382,7 @@
       "upstream/http/cves/2026/CVE-2026-22679.yaml",
       "upstream/http/cves/2026/CVE-2026-22683.yaml",
       "upstream/http/cves/2026/CVE-2026-22739.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/cves/2026/CVE-2026-22777.yaml",
       "upstream/http/cves/2026/CVE-2026-22778.yaml",
       "upstream/http/cves/2026/CVE-2026-22812.yaml",
@@ -18459,6 +18461,7 @@
       "upstream/http/cves/2026/CVE-2026-22679.yaml",
       "upstream/http/cves/2026/CVE-2026-22683.yaml",
       "upstream/http/cves/2026/CVE-2026-22739.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/cves/2026/CVE-2026-22777.yaml",
       "upstream/http/cves/2026/CVE-2026-22778.yaml",
       "upstream/http/cves/2026/CVE-2026-22812.yaml",
@@ -20137,6 +20140,7 @@
       "upstream/http/cves/2018/CVE-2018-1207.yaml",
       "upstream/http/cves/2018/CVE-2018-1217.yaml",
       "upstream/http/cves/2025/CVE-2025-36604.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/default-logins/dell/dell-dpi-default-login.yaml",
       "upstream/http/default-logins/dell/dell-idrac-default-login.yaml",
       "upstream/http/default-logins/dell/dell-idrac9-default-login.yaml",
@@ -36147,6 +36151,7 @@
       "upstream/http/cves/2026/CVE-2026-19632.yaml",
       "upstream/http/cves/2026/CVE-2026-19697.yaml",
       "upstream/http/cves/2026/CVE-2026-2113.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/cves/2026/CVE-2026-22777.yaml",
       "upstream/http/cves/2026/CVE-2026-22778.yaml",
       "upstream/http/cves/2026/CVE-2026-23760.yaml",
@@ -44751,6 +44756,7 @@
       "upstream/http/cves/2026/CVE-2026-108123.yaml",
       "upstream/http/cves/2026/CVE-2026-120446.yaml",
       "upstream/http/cves/2026/CVE-2026-123698.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/cves/2026/CVE-2026-27584.yaml",
       "upstream/http/cves/2026/CVE-2026-3335.yaml",
       "upstream/http/cves/2026/CVE-2026-33638.yaml"
@@ -56881,6 +56887,7 @@
       "upstream/http/cves/2026/CVE-2026-21858.yaml",
       "upstream/http/cves/2026/CVE-2026-21877.yaml",
       "upstream/http/cves/2026/CVE-2026-22679.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/cves/2026/CVE-2026-22812.yaml",
       "upstream/http/cves/2026/CVE-2026-23744.yaml",
       "upstream/http/cves/2026/CVE-2026-24207.yaml",
@@ -79949,6 +79956,7 @@
     ],
     "wms": [
       "upstream/http/cves/2025/CVE-2025-58360.yaml",
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/technologies/wms-server-detect.yaml"
     ],
     "wmt": [
@@ -86116,6 +86124,7 @@
       "upstream/http/cves/2024/CVE-2024-25735.yaml"
     ],
     "wyse": [
+      "upstream/http/cves/2026/CVE-2026-22765.yaml",
       "upstream/http/vulnerabilities/other/wyse-devicegroup-register.yaml"
     ],
     "x": [
