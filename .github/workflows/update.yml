@@ -18,10 +18,13 @@ jobs:
           # Clone depth 1 to save time/space
           git clone --depth 1 https://github.com/projectdiscovery/nuclei-templates.git upstream_temp
           mkdir -p upstream
-          # Remove existing http directory to allow overwrite
-          rm -rf upstream/http
-          # Move only the http directory as requested
+          # Remove existing http and helpers directories to allow overwrite
+          rm -rf upstream/http helpers
+          # Move the http directory and shared helpers directory
           mv upstream_temp/http upstream/
+          if [ -d upstream_temp/helpers ]; then
+            mv upstream_temp/helpers ./helpers
+          fi
           rm -rf upstream_temp
 
       - name: Ensure directories and CSVs exist
@@ -51,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
-          git add cves.json cves.json-checksum.txt unverified.csv changed_after_verified.csv failed.csv tags-index.json upstream/ altmap_verified/ altmap_failed/
+          git add cves.json cves.json-checksum.txt helpers-manifest.json helpers-checksum.txt unverified.csv changed_after_verified.csv failed.csv tags-index.json upstream/ helpers/ altmap_verified/ altmap_failed/
           git diff --cached --quiet || git commit -m "Automated update of template indexes and tracking files"
 
       - name: Push changes
@@ -64,6 +67,8 @@ jobs:
         run: |
           curl -s https://purge.jsdelivr.net/gh/mohammedgabr/altmap_updates@main/cves.json-checksum.txt
           curl -s https://purge.jsdelivr.net/gh/mohammedgabr/altmap_updates@main/cves.json
+          curl -s https://purge.jsdelivr.net/gh/mohammedgabr/altmap_updates@main/helpers-checksum.txt
+          curl -s https://purge.jsdelivr.net/gh/mohammedgabr/altmap_updates@main/helpers-manifest.json
 
       - name: Send FCM Notification
         if: steps.gen.outputs.new_count != '' && steps.gen.outputs.new_count != '0'

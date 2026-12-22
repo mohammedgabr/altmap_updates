@@ -54,6 +54,32 @@ type Template struct {
 		Tags           FlexTags       `yaml:"tags"`
 		Classification map[string]any `yaml:"classification"`
 	} `yaml:"info"`
+	HTTP       []any `yaml:"http"`
+	Requests   []any `yaml:"requests"`
+	Javascript []any `yaml:"javascript"`
+	Headless   []any `yaml:"headless"`
+	Code       []any `yaml:"code"`
+	TCP        []any `yaml:"tcp"`
+	Network    []any `yaml:"network"`
+	DNS        []any `yaml:"dns"`
+	SSL        []any `yaml:"ssl"`
+	Websocket  []any `yaml:"websocket"`
+	Whois      []any `yaml:"whois"`
+	File       []any `yaml:"file"`
+}
+
+func (t *Template) isPureHTTP() bool {
+	return (len(t.HTTP) > 0 || len(t.Requests) > 0) &&
+		len(t.Javascript) == 0 &&
+		len(t.Headless) == 0 &&
+		len(t.Code) == 0 &&
+		len(t.TCP) == 0 &&
+		len(t.Network) == 0 &&
+		len(t.DNS) == 0 &&
+		len(t.SSL) == 0 &&
+		len(t.Websocket) == 0 &&
+		len(t.Whois) == 0 &&
+		len(t.File) == 0
 }
 
 // CVSEntry is the schema for cves.json (JSONLines)
@@ -86,6 +112,9 @@ func main() {
 	cvesJsonPath := "../cves.json"
 	checksumPath := "../cves.json-checksum.txt"
 	tagsIndexPath := "../tags-index.json"
+	helpersRoot := "../helpers"
+	helpersManifestPath := "../helpers-manifest.json"
+	helpersChecksumPath := "../helpers-checksum.txt"
 
 	// 0. Store old checksum and existing file paths before regenerating cves.json
 	oldChecksum := ""
@@ -161,6 +190,11 @@ func main() {
 		var t Template
 		if err := yaml.Unmarshal(templateData, &t); err != nil {
 			fmt.Printf("Warning: Failed to parse %s: %v\n", path, err)
+			return nil
+		}
+
+		// Skip non-pure-HTTP templates
+		if !t.isPureHTTP() {
 			return nil
 		}
 
@@ -275,8 +309,11 @@ func main() {
 	tagsJson, _ := json.MarshalIndent(tagsOutput, "", "  ")
 	os.WriteFile(tagsIndexPath, tagsJson, 0644)
 
-	fmt.Printf("Done in %v. Processed %d templates (%d new, checksum changed: %v).\n",
-		time.Since(startTime), len(cveEntries), newCount, oldChecksum != newChecksum)
+	// 9.5. Generate helpers manifest & checksum
+	helpersCount := generateHelpersManifest(helpersRoot, helpersManifestPath, helpersChecksumPath)
+
+	fmt.Printf("Done in %v. Processed %d templates (%d new, checksum changed: %v, %d helper files).\n",
+		time.Since(startTime), len(cveEntries), newCount, oldChecksum != newChecksum, helpersCount)
 
 	// 10. Expose new_count to GitHub Actions so FCM notification runs ONLY after push & CDN purge
 	if outputPath := os.Getenv("GITHUB_OUTPUT"); outputPath != "" {
@@ -380,6 +417,55 @@ func checkUpstreamChanges(upstreamPath, csvPath string, changedList *[][]string,
 		relPath, _ := filepath.Rel("../upstream", upstreamPath)
 		*changedList = append(*changedList, []string{id, relPath})
 	}
+}
+
+func generateHelpersManifest(helpersRoot, manifestPath, checksumPath string) int {
+	manifest := make(map[string]string)
+	if info, err := os.Stat(helpersRoot); err != nil || !info.IsDir() {
+		fmt.Printf("Note: helpers directory not found at %s; skipping manifest.\n", helpersRoot)
+		return 0
+	}
+
+	parentDir := filepath.Dir(helpersRoot)
+	_ = filepath.Walk(helpersRoot, func(path string, info os.FileInfo, err error) error {
+		if err != nil || info.IsDir() {
+			return nil
+		}
+		base := filepath.Base(path)
+		if base == ".DS_Store" || strings.HasPrefix(base, ".git") {
+			return nil
+		}
+		f, err := os.Open(path)
+		if err != nil {
+			fmt.Printf("Warning: Failed to open helper %s: %v\n", path, err)
+			return nil
+		}
+		h := sha256.New()
+		_, copyErr := io.Copy(h, f)
+		f.Close()
+		if copyErr != nil {
+			fmt.Printf("Warning: Failed to hash helper %s: %v\n", path, copyErr)
+			return nil
+		}
+		rel, err := filepath.Rel(parentDir, path)
+		if err != nil {
+			return nil
+		}
+		manifest[filepath.ToSlash(rel)] = fmt.Sprintf("%x", h.Sum(nil))
+		return nil
+	})
+
+	data, err := json.MarshalIndent(manifest, "", "  ")
+	if err != nil {
+		fmt.Printf("Warning: Failed to marshal helpers manifest: %v\n", err)
+		return 0
+	}
+	if err := os.WriteFile(manifestPath, append(data, '\n'), 0644); err != nil {
+		fmt.Printf("Warning: Failed to write helpers manifest: %v\n", err)
+		return 0
+	}
+	genChecksum(manifestPath, checksumPath)
+	return len(manifest)
 }
 
 func genChecksum(filePath, outputPath string) string {
