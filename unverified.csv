@@ -803,6 +803,7 @@ CVE-2026-96654,http/cves/2026/CVE-2026-96654.yaml
 CVE-2026-96656,http/cves/2026/CVE-2026-96656.yaml
 CVE-2026-96662,http/cves/2026/CVE-2026-96662.yaml
 CVE-2026-97229,http/cves/2026/CVE-2026-97229.yaml
+CVE-2026-97875,http/cves/2026/CVE-2026-97875.yaml
 airflow-v3-default-login,http/default-logins/apache/airflow-v3-default-login.yaml
 apisix-default-login,http/default-logins/apache/apisix-default-login.yaml
 dubbo-admin-default-login,http/default-logins/apache/dubbo-admin-default-login.yaml

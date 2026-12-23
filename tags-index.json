@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:53:40Z",
+  "generated_at": "2026-12-23T04:30:33Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -23143,6 +23143,7 @@
       "upstream/http/cves/2026/CVE-2026-97229.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-97359.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-97359.yaml",
+      "upstream/http/cves/2026/CVE-2026-97875.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9833.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9833.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9848.yaml",
@@ -32420,6 +32421,7 @@
       "upstream/http/cves/2026/CVE-2026-97229.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-97359.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-97359.yaml",
+      "upstream/http/cves/2026/CVE-2026-97875.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9833.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9833.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9848.yaml",
@@ -45008,7 +45010,8 @@
       "altmap_verified/http/cves/2022/CVE-2022-28108.yaml",
       "altmap_verified/http/cves/2022/CVE-2022-28108.yaml",
       "altmap_verified/http/cves/2024/CVE-2024-24759.yaml",
-      "altmap_verified/http/cves/2024/CVE-2024-24759.yaml"
+      "altmap_verified/http/cves/2024/CVE-2024-24759.yaml",
+      "upstream/http/cves/2026/CVE-2026-97875.yaml"
     ],
     "dnsmasq": [
       "altmap_verified/http/exposures/files/dnsmasq-config.yaml",
@@ -66168,8 +66171,6 @@
       "altmap_verified/http/cves/2025/CVE-2025-8110.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-0770.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-0770.yaml",
-      "upstream/http/cves/2026/CVE-2026-0920.yaml",
-      "upstream/http/cves/2026/CVE-2026-101767.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-102764.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-102764.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-102895.yaml",
@@ -81983,6 +81984,9 @@
     "origin": [
       "altmap_verified/http/osint/phishing/origin-phish.yaml",
       "altmap_verified/http/osint/phishing/origin-phish.yaml"
+    ],
+    "origin-bypass": [
+      "upstream/http/cves/2026/CVE-2026-97875.yaml"
     ],
     "orm-leak": [
       "altmap_verified/http/cves/2024/CVE-2024-47062.yaml",
@@ -98792,6 +98796,7 @@
       "altmap_verified/http/osint/phishing/robinhood-phish.yaml"
     ],
     "roblox": [
+      "upstream/http/cves/2026/CVE-2026-97875.yaml",
       "altmap_verified/http/osint/phishing/roblox-phish.yaml",
       "altmap_verified/http/osint/phishing/roblox-phish.yaml",
       "altmap_verified/http/osint/user-enumeration/roblox.yaml",
@@ -98868,6 +98873,9 @@
     "rockwell": [
       "altmap_verified/http/exposed-panels/rockwell-factorytalk-viewpoint-panel.yaml",
       "altmap_verified/http/exposed-panels/rockwell-factorytalk-viewpoint-panel.yaml"
+    ],
+    "rojo": [
+      "upstream/http/cves/2026/CVE-2026-97875.yaml"
     ],
     "roku": [
       "altmap_verified/http/osint/phishing/roku-phish.yaml",
@@ -115644,6 +115652,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-9506.yaml",
       "upstream/http/cves/2026/CVE-2026-96652.yaml",
       "upstream/http/cves/2026/CVE-2026-96654.yaml",
+      "upstream/http/cves/2026/CVE-2026-97875.yaml",
       "altmap_verified/http/exposed-panels/beego-admin-dashboard.yaml",
       "altmap_verified/http/exposed-panels/beego-admin-dashboard.yaml",
       "altmap_verified/http/exposed-panels/epson-access-detect.yaml",
@@ -121029,6 +121038,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-142640.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142640.yaml",
       "upstream/http/cves/2026/CVE-2026-142748.yaml",
+      "upstream/http/cves/2026/CVE-2026-143945.yaml",
       "upstream/http/cves/2026/CVE-2026-147683.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-14894.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-14894.yaml",
@@ -129258,6 +129268,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-9198.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
+      "upstream/http/cves/2026/CVE-2026-97875.yaml",
       "altmap_verified/http/default-logins/3com/3Com-wireless-default-login.yaml",
       "altmap_verified/http/default-logins/3com/3Com-wireless-default-login.yaml",
       "altmap_verified/http/default-logins/3com/3com-nj2000-default-login.yaml",
