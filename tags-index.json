@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:37:42Z",
+  "generated_at": "2026-12-25T04:17:25Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -5063,6 +5063,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-137189.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-140348.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-140348.yaml",
+      "upstream/http/cves/2026/CVE-2026-141275.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
       "upstream/http/cves/2026/CVE-2026-146603.yaml",
@@ -22108,6 +22109,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-140348.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1405.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1405.yaml",
+      "upstream/http/cves/2026/CVE-2026-141275.yaml",
       "upstream/http/cves/2026/CVE-2026-142119.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
@@ -31396,6 +31398,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-140348.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1405.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1405.yaml",
+      "upstream/http/cves/2026/CVE-2026-141275.yaml",
       "upstream/http/cves/2026/CVE-2026-142119.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
@@ -63326,6 +63329,7 @@
       "upstream/http/cves/2026/CVE-2026-1281.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1340.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1340.yaml",
+      "upstream/http/cves/2026/CVE-2026-141275.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1603.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1603.yaml",
       "altmap_verified/http/exposed-panels/incapptic-connect-panel.yaml",
@@ -99896,6 +99900,7 @@
       "altmap_verified/http/cves/2022/CVE-2022-23131.yaml",
       "altmap_verified/http/cves/2023/CVE-2023-3519.yaml",
       "altmap_verified/http/cves/2023/CVE-2023-3519.yaml",
+      "upstream/http/cves/2026/CVE-2026-141275.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-19490.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-19490.yaml",
       "altmap_verified/http/exposed-panels/ghe-encrypt-saml.yaml",
@@ -121077,6 +121082,7 @@
       "upstream/http/cves/2026/CVE-2026-129244.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-129448.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-129448.yaml",
+      "upstream/http/cves/2026/CVE-2026-13001.yaml",
       "upstream/http/cves/2026/CVE-2026-130796.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-132165.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-132165.yaml",
@@ -121103,6 +121109,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-140348.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1405.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1405.yaml",
+      "upstream/http/cves/2026/CVE-2026-141275.yaml",
       "upstream/http/cves/2026/CVE-2026-142119.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-142383.yaml",
@@ -122042,6 +122049,9 @@
     "vtimesync": [
       "altmap_verified/http/cves/2024/CVE-2024-6049.yaml",
       "altmap_verified/http/cves/2024/CVE-2024-6049.yaml"
+    ],
+    "vtm": [
+      "upstream/http/cves/2026/CVE-2026-141275.yaml"
     ],
     "vtscada": [
       "altmap_verified/http/exposed-panels/vtscada-panel.yaml",
