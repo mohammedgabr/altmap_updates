@@ -574,6 +574,7 @@ CVE-2026-117566,http/cves/2026/CVE-2026-117566.yaml
 CVE-2026-118203,http/cves/2026/CVE-2026-118203.yaml
 CVE-2026-118421,http/cves/2026/CVE-2026-118421.yaml
 CVE-2026-118423,http/cves/2026/CVE-2026-118423.yaml
+CVE-2026-119155,http/cves/2026/CVE-2026-119155.yaml
 CVE-2026-119977,http/cves/2026/CVE-2026-119977.yaml
 CVE-2026-120409,http/cves/2026/CVE-2026-120409.yaml
 CVE-2026-120701,http/cves/2026/CVE-2026-120701.yaml
@@ -713,6 +714,7 @@ CVE-2026-42608,http/cves/2026/CVE-2026-42608.yaml
 CVE-2026-42897,http/cves/2026/CVE-2026-42897.yaml
 CVE-2026-44262,http/cves/2026/CVE-2026-44262.yaml
 CVE-2026-44381,http/cves/2026/CVE-2026-44381.yaml
+CVE-2026-44573,http/cves/2026/CVE-2026-44573.yaml
 CVE-2026-45247,http/cves/2026/CVE-2026-45247.yaml
 CVE-2026-46372,http/cves/2026/CVE-2026-46372.yaml
 CVE-2026-48030,http/cves/2026/CVE-2026-48030.yaml
@@ -765,6 +767,7 @@ CVE-2026-63644,http/cves/2026/CVE-2026-63644.yaml
 CVE-2026-63645,http/cves/2026/CVE-2026-63645.yaml
 CVE-2026-6433,http/cves/2026/CVE-2026-6433.yaml
 CVE-2026-64849,http/cves/2026/CVE-2026-64849.yaml
+CVE-2026-64854,http/cves/2026/CVE-2026-64854.yaml
 CVE-2026-65761,http/cves/2026/CVE-2026-65761.yaml
 CVE-2026-69083,http/cves/2026/CVE-2026-69083.yaml
 CVE-2026-69157,http/cves/2026/CVE-2026-69157.yaml
@@ -808,6 +811,8 @@ CVE-2026-92998,http/cves/2026/CVE-2026-92998.yaml
 CVE-2026-93389,http/cves/2026/CVE-2026-93389.yaml
 CVE-2026-93485,http/cves/2026/CVE-2026-93485.yaml
 CVE-2026-93674,http/cves/2026/CVE-2026-93674.yaml
+CVE-2026-94599,http/cves/2026/CVE-2026-94599.yaml
+CVE-2026-95858,http/cves/2026/CVE-2026-95858.yaml
 CVE-2026-96652,http/cves/2026/CVE-2026-96652.yaml
 CVE-2026-96654,http/cves/2026/CVE-2026-96654.yaml
 CVE-2026-96656,http/cves/2026/CVE-2026-96656.yaml
@@ -879,6 +884,7 @@ inventree-panel,http/exposed-panels/inventree-panel.yaml
 logto-panel,http/exposed-panels/logto-panel.yaml
 mguard-security-appliance-panel,http/exposed-panels/mguard-security-appliance-panel.yaml
 netbox-panel,http/exposed-panels/netbox-panel.yaml
+nezha-panel,http/exposed-panels/nezha-panel.yaml
 ombi-panel,http/exposed-panels/ombi-panel.yaml
 sap-cloud-connector-panel,http/exposed-panels/sap-cloud-connector-panel.yaml
 symantec-phishing-panel,http/exposed-panels/symantec/symantec-phishing-panel.yaml
@@ -886,6 +892,7 @@ whoogle-search-panel,http/exposed-panels/whoogle-search-panel.yaml
 directus-api-exposure,http/exposures/apis/directus-api-exposure.yaml
 grafana-loki-api-exposure,http/exposures/apis/grafana-loki-api-exposure.yaml
 kedro-viz-exposure,http/exposures/apis/kedro-viz-exposure.yaml
+mastra-api-exposure,http/exposures/apis/mastra-api-exposure.yaml
 nats-monitoring-exposure,http/exposures/apis/nats-monitoring-exposure.yaml
 php-backup-files,http/exposures/backups/php-backup-files.yaml
 apache-skywalking-horizon-ui-config,http/exposures/configs/apache-skywalking-horizon-ui-config.yaml
@@ -1089,6 +1096,7 @@ element-web-detect,http/technologies/element-web-detect.yaml
 apache-httpd-eol,http/technologies/eol/apache-httpd-eol.yaml
 nginx-eol,http/technologies/eol/nginx-eol.yaml
 grocy-detect,http/technologies/grocy-detect.yaml
+mastra-detect,http/technologies/mastra-detect.yaml
 mcp-inspector-detect,http/technologies/mcp-inspector-detect.yaml
 mealie-detect,http/technologies/mealie-detect.yaml
 opencloud-detect,http/technologies/opencloud-detect.yaml

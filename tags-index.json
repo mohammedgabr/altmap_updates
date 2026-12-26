@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:17:25Z",
+  "generated_at": "2026-12-26T04:15:46Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -1407,8 +1407,10 @@
       "altmap_verified/http/exposed-panels/openhands-panel.yaml",
       "altmap_verified/http/exposed-panels/superagi-panel.yaml",
       "altmap_verified/http/exposed-panels/superagi-panel.yaml",
+      "upstream/http/exposures/apis/mastra-api-exposure.yaml",
       "altmap_verified/http/exposures/files/a2a-agent-card-enum.yaml",
-      "altmap_verified/http/exposures/files/a2a-agent-card-enum.yaml"
+      "altmap_verified/http/exposures/files/a2a-agent-card-enum.yaml",
+      "upstream/http/technologies/mastra-detect.yaml"
     ],
     "agent-zero": [
       "altmap_verified/http/cves/2025/CVE-2025-55523.yaml",
@@ -1531,6 +1533,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-85688.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-88062.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-88062.yaml",
+      "upstream/http/cves/2026/CVE-2026-95858.yaml",
       "altmap_verified/http/default-logins/decolua/9router-default-login.yaml",
       "altmap_verified/http/default-logins/decolua/9router-default-login.yaml",
       "altmap_verified/http/exposed-panels/activepieces-panel.yaml",
@@ -1676,6 +1679,7 @@
       "altmap_verified/http/exposures/apis/flowise-chatflows-exposure.yaml",
       "altmap_verified/http/exposures/apis/langflow-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/langflow-api-exposure.yaml",
+      "upstream/http/exposures/apis/mastra-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "altmap_verified/http/exposures/apis/vllm-openai-api-exposed.yaml",
@@ -1757,6 +1761,7 @@
       "altmap_verified/http/technologies/luaniaoagent-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
+      "upstream/http/technologies/mastra-detect.yaml",
       "upstream/http/technologies/mcp-inspector-detect.yaml",
       "altmap_verified/http/technologies/mindsdb-detect.yaml",
       "altmap_verified/http/technologies/mindsdb-detect.yaml",
@@ -5157,6 +5162,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-44478.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
+      "upstream/http/cves/2026/CVE-2026-44573.yaml",
       "upstream/http/cves/2026/CVE-2026-48558.yaml",
       "upstream/http/cves/2026/CVE-2026-48611.yaml",
       "upstream/http/cves/2026/CVE-2026-48710.yaml",
@@ -10322,6 +10328,7 @@
       "altmap_verified/http/misconfiguration/installer/circarlife-setup.yaml"
     ],
     "circleci": [
+      "upstream/http/cves/2026/CVE-2026-95858.yaml",
       "upstream/http/exposures/configs/circleci-config.yaml",
       "altmap_verified/http/exposures/configs/circleci-ssh-config.yaml",
       "altmap_verified/http/exposures/configs/circleci-ssh-config.yaml",
@@ -21947,6 +21954,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-118539.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118754.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118754.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119199.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119199.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
@@ -22658,6 +22666,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-44478.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
+      "upstream/http/cves/2026/CVE-2026-44573.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44825.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44825.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-45140.yaml",
@@ -22922,6 +22931,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-64638.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-64638.yaml",
       "upstream/http/cves/2026/CVE-2026-64849.yaml",
+      "upstream/http/cves/2026/CVE-2026-64854.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-64858.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-64858.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-6495.yaml",
@@ -23153,8 +23163,10 @@
       "altmap_verified/http/cves/2026/CVE-2026-94169.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-94503.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-94503.yaml",
+      "upstream/http/cves/2026/CVE-2026-94599.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9506.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9506.yaml",
+      "upstream/http/cves/2026/CVE-2026-95858.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
       "upstream/http/cves/2026/CVE-2026-96652.yaml",
@@ -31236,6 +31248,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-118539.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118754.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118754.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119199.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119199.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
@@ -31947,6 +31960,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-44478.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
+      "upstream/http/cves/2026/CVE-2026-44573.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44825.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44825.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-45140.yaml",
@@ -32211,6 +32225,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-64638.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-64638.yaml",
       "upstream/http/cves/2026/CVE-2026-64849.yaml",
+      "upstream/http/cves/2026/CVE-2026-64854.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-64858.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-64858.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-6495.yaml",
@@ -32441,8 +32456,10 @@
       "altmap_verified/http/cves/2026/CVE-2026-94169.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-94503.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-94503.yaml",
+      "upstream/http/cves/2026/CVE-2026-94599.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9506.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9506.yaml",
+      "upstream/http/cves/2026/CVE-2026-95858.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
       "upstream/http/cves/2026/CVE-2026-96652.yaml",
@@ -35188,6 +35205,7 @@
       "altmap_verified/http/exposed-panels/nexpose-panel.yaml",
       "altmap_verified/http/exposed-panels/nexus-panel.yaml",
       "altmap_verified/http/exposed-panels/nexus-panel.yaml",
+      "upstream/http/exposed-panels/nezha-panel.yaml",
       "altmap_verified/http/exposed-panels/ngsurvey-panel.yaml",
       "altmap_verified/http/exposed-panels/ngsurvey-panel.yaml",
       "altmap_verified/http/exposed-panels/nmon-login-panel.yaml",
@@ -36116,6 +36134,7 @@
       "altmap_verified/http/technologies/mappproxy-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
+      "upstream/http/technologies/mastra-detect.yaml",
       "altmap_verified/http/technologies/mathesar-detect.yaml",
       "altmap_verified/http/technologies/mathesar-detect.yaml",
       "altmap_verified/http/technologies/mayan-edms-detect.yaml",
@@ -39317,6 +39336,7 @@
       "altmap_verified/http/exposed-panels/nextcloudpi-panel.yaml",
       "altmap_verified/http/exposed-panels/nexus-panel.yaml",
       "altmap_verified/http/exposed-panels/nexus-panel.yaml",
+      "upstream/http/exposed-panels/nezha-panel.yaml",
       "altmap_verified/http/exposed-panels/nginx-admin-panel.yaml",
       "altmap_verified/http/exposed-panels/nginx-admin-panel.yaml",
       "altmap_verified/http/exposed-panels/nginx-proxy-manager.yaml",
@@ -43735,6 +43755,7 @@
       "altmap_verified/http/technologies/mappproxy-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
+      "upstream/http/technologies/mastra-detect.yaml",
       "altmap_verified/http/technologies/materialize-css-detect.yaml",
       "altmap_verified/http/technologies/materialize-css-detect.yaml",
       "altmap_verified/http/technologies/matomo-rum-detect.yaml",
@@ -49600,6 +49621,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-44025.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44478.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44478.yaml",
+      "upstream/http/cves/2026/CVE-2026-44573.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-45332.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-45332.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-45397.yaml",
@@ -49781,6 +49803,7 @@
       "altmap_verified/http/exposures/apis/langflow-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/litellm-api-key-detect.yaml",
       "altmap_verified/http/exposures/apis/litellm-api-key-detect.yaml",
+      "upstream/http/exposures/apis/mastra-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "upstream/http/exposures/apis/nats-monitoring-exposure.yaml",
@@ -59222,6 +59245,9 @@
       "altmap_verified/http/cves/2021/CVE-2021-25112.yaml",
       "altmap_verified/http/cves/2021/CVE-2021-25112.yaml"
     ],
+    "i18n": [
+      "upstream/http/cves/2026/CVE-2026-44573.yaml"
+    ],
     "i3geo": [
       "altmap_verified/http/cves/2022/CVE-2022-32409.yaml",
       "altmap_verified/http/cves/2022/CVE-2022-32409.yaml",
@@ -67511,6 +67537,7 @@
       "upstream/http/cves/2025/CVE-2025-58045.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-44551.yaml",
+      "upstream/http/cves/2026/CVE-2026-64854.yaml",
       "altmap_verified/http/exposed-panels/ldap-account-manager-panel.yaml",
       "altmap_verified/http/exposed-panels/ldap-account-manager-panel.yaml",
       "altmap_verified/http/exposures/logs/teampass-ldap.yaml",
@@ -67519,6 +67546,9 @@
       "altmap_verified/http/misconfiguration/unauth-ldap-account-manager.yaml",
       "altmap_verified/http/technologies/lldap-detect.yaml",
       "altmap_verified/http/technologies/lldap-detect.yaml"
+    ],
+    "ldap-injection": [
+      "upstream/http/cves/2026/CVE-2026-64854.yaml"
     ],
     "ldap-wp-login-integration-with-active-directory": [
       "altmap_verified/http/vulnerabilities/wordpress/ldap-wp-login-xss.yaml",
@@ -70309,6 +70339,7 @@
       "altmap_verified/http/exposures/apis/langflow-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/litellm-api-key-detect.yaml",
       "altmap_verified/http/exposures/apis/litellm-api-key-detect.yaml",
+      "upstream/http/exposures/apis/mastra-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "altmap_verified/http/exposures/apis/vllm-openai-api-exposed.yaml",
@@ -70329,6 +70360,7 @@
       "altmap_verified/http/technologies/litellm-swagger-detect.yaml",
       "altmap_verified/http/technologies/llamacpp-detect.yaml",
       "altmap_verified/http/technologies/llamacpp-detect.yaml",
+      "upstream/http/technologies/mastra-detect.yaml",
       "altmap_verified/http/technologies/opik-detect.yaml",
       "altmap_verified/http/technologies/opik-detect.yaml",
       "altmap_verified/http/technologies/portkey-ai-detect.yaml",
@@ -73117,6 +73149,10 @@
       "altmap_verified/http/osint/user-enumeration/mastown-mastodon-instance.yaml",
       "altmap_verified/http/osint/user-enumeration/mastown-mastodon-instance.yaml"
     ],
+    "mastra": [
+      "upstream/http/exposures/apis/mastra-api-exposure.yaml",
+      "upstream/http/technologies/mastra-detect.yaml"
+    ],
     "matamko": [
       "altmap_verified/http/cves/2010/CVE-2010-1495.yaml",
       "altmap_verified/http/cves/2010/CVE-2010-1495.yaml"
@@ -73297,6 +73333,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-82456.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-93680.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-93680.yaml",
+      "upstream/http/cves/2026/CVE-2026-95858.yaml",
       "altmap_verified/http/exposed-panels/splunk-mcp-server-ide-login.yaml",
       "altmap_verified/http/exposed-panels/splunk-mcp-server-ide-login.yaml",
       "altmap_verified/http/exposures/apis/exposed-mcp-server.yaml",
@@ -74607,6 +74644,7 @@
       "altmap_verified/http/exposures/apis/chroma-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/chroma-api-exposure.yaml",
       "upstream/http/exposures/apis/grafana-loki-api-exposure.yaml",
+      "upstream/http/exposures/apis/mastra-api-exposure.yaml",
       "upstream/http/exposures/apis/nats-monitoring-exposure.yaml",
       "altmap_verified/http/exposures/apis/prefect-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/prefect-api-exposure.yaml",
@@ -77074,6 +77112,7 @@
       "altmap_verified/http/exposed-panels/emoncms-panel.yaml",
       "altmap_verified/http/exposed-panels/evidently-ai-panel.yaml",
       "altmap_verified/http/exposed-panels/evidently-ai-panel.yaml",
+      "upstream/http/exposed-panels/nezha-panel.yaml",
       "altmap_verified/http/exposed-panels/solar-log-panel.yaml",
       "altmap_verified/http/exposed-panels/solar-log-panel.yaml",
       "altmap_verified/http/exposed-panels/xymon-exposure.yaml",
@@ -78685,6 +78724,7 @@
       "upstream/http/cves/2025/CVE-2025-55184.yaml",
       "altmap_verified/http/cves/2025/CVE-2025-57822.yaml",
       "altmap_verified/http/cves/2025/CVE-2025-57822.yaml",
+      "upstream/http/cves/2026/CVE-2026-44573.yaml",
       "altmap_verified/http/exposures/configs/nextjs-vite-public-env.yaml",
       "altmap_verified/http/exposures/configs/nextjs-vite-public-env.yaml",
       "altmap_verified/http/exposures/files/next-js-config-file.yaml",
@@ -78729,7 +78769,8 @@
     ],
     "nezha": [
       "altmap_verified/http/cves/2026/CVE-2026-53519.yaml",
-      "altmap_verified/http/cves/2026/CVE-2026-53519.yaml"
+      "altmap_verified/http/cves/2026/CVE-2026-53519.yaml",
+      "upstream/http/exposed-panels/nezha-panel.yaml"
     ],
     "nft": [
       "altmap_verified/http/vulnerabilities/other/xhibiter-nft-sqli.yaml",
@@ -79481,6 +79522,9 @@
       "altmap_verified/http/exposures/files/nuget-package-config.yaml",
       "altmap_verified/http/exposures/tokens/nuget/nuget-api-key.yaml",
       "altmap_verified/http/exposures/tokens/nuget/nuget-api-key.yaml"
+    ],
+    "nukeviet": [
+      "upstream/http/cves/2026/CVE-2026-94599.yaml"
     ],
     "nuovo": [
       "altmap_verified/http/cves/2023/CVE-2023-29887.yaml",
@@ -89112,6 +89156,7 @@
       "altmap_verified/http/exposed-panels/nextcloudpi-panel.yaml",
       "altmap_verified/http/exposed-panels/nexus-panel.yaml",
       "altmap_verified/http/exposed-panels/nexus-panel.yaml",
+      "upstream/http/exposed-panels/nezha-panel.yaml",
       "altmap_verified/http/exposed-panels/nginx-admin-panel.yaml",
       "altmap_verified/http/exposed-panels/nginx-admin-panel.yaml",
       "altmap_verified/http/exposed-panels/nginx-proxy-manager.yaml",
@@ -99757,6 +99802,7 @@
       "altmap_verified/http/cves/2024/CVE-2024-4348.yaml"
     ],
     "s3": [
+      "upstream/http/cves/2026/CVE-2026-64854.yaml",
       "altmap_verified/http/exposures/configs/s3cfg-config.yaml",
       "altmap_verified/http/exposures/configs/s3cfg-config.yaml",
       "altmap_verified/http/exposures/configs/wpconfig-aws-keys.yaml",
@@ -104661,6 +104707,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-118066.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118066.yaml",
       "upstream/http/cves/2026/CVE-2026-118421.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1207.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1207.yaml",
       "upstream/http/cves/2026/CVE-2026-123488.yaml",
@@ -108478,6 +108525,7 @@
       "altmap_verified/http/technologies/mappproxy-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
       "altmap_verified/http/technologies/marqo-detect.yaml",
+      "upstream/http/technologies/mastra-detect.yaml",
       "altmap_verified/http/technologies/materialize-css-detect.yaml",
       "altmap_verified/http/technologies/materialize-css-detect.yaml",
       "altmap_verified/http/technologies/mathesar-detect.yaml",
@@ -111076,6 +111124,7 @@
       "altmap_verified/http/cves/2025/CVE-2025-5287.yaml",
       "altmap_verified/http/cves/2025/CVE-2025-5287.yaml",
       "upstream/http/cves/2026/CVE-2026-107654.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "upstream/http/cves/2026/CVE-2026-12741.yaml",
       "upstream/http/cves/2026/CVE-2026-14554.yaml",
       "upstream/http/cves/2026/CVE-2026-15090.yaml",
@@ -115721,6 +115770,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-94503.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9506.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9506.yaml",
+      "upstream/http/cves/2026/CVE-2026-95858.yaml",
       "upstream/http/cves/2026/CVE-2026-96652.yaml",
       "upstream/http/cves/2026/CVE-2026-96654.yaml",
       "upstream/http/cves/2026/CVE-2026-97875.yaml",
@@ -115759,6 +115809,7 @@
       "upstream/http/exposures/apis/kedro-viz-exposure.yaml",
       "altmap_verified/http/exposures/apis/langflow-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/langflow-api-exposure.yaml",
+      "upstream/http/exposures/apis/mastra-api-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "altmap_verified/http/exposures/apis/mcp-streamable-http-exposure.yaml",
       "altmap_verified/http/exposures/apis/victoriametrics-vmagent-api-exposure.yaml",
@@ -117128,6 +117179,12 @@
     "version-detection": [
       "upstream/http/cves/2026/CVE-2026-72529.yaml",
       "upstream/http/cves/2026/CVE-2026-72530.yaml"
+    ],
+    "versity": [
+      "upstream/http/cves/2026/CVE-2026-64854.yaml"
+    ],
+    "versitygw": [
+      "upstream/http/cves/2026/CVE-2026-64854.yaml"
     ],
     "vertaai": [
       "altmap_verified/http/cves/2023/CVE-2023-6023.yaml",
@@ -121044,6 +121101,7 @@
       "upstream/http/cves/2026/CVE-2026-118423.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118539.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118539.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119757.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119757.yaml",
       "upstream/http/cves/2026/CVE-2026-119977.yaml",
@@ -129348,6 +129406,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-90817.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9198.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9198.yaml",
+      "upstream/http/cves/2026/CVE-2026-94599.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9586.yaml",
       "upstream/http/cves/2026/CVE-2026-97875.yaml",
@@ -138884,6 +138943,7 @@
       "upstream/http/cves/2026/CVE-2026-118423.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118523.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118523.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119485.yaml",
@@ -141887,6 +141947,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-118267.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118523.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118523.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
       "upstream/http/cves/2026/CVE-2026-119977.yaml",
@@ -144661,6 +144722,7 @@
       "upstream/http/cves/2026/CVE-2026-118421.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118523.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-118523.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119302.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119485.yaml",
@@ -146362,6 +146424,7 @@
     "wpforo": [
       "altmap_verified/http/cves/2023/CVE-2023-2309.yaml",
       "altmap_verified/http/cves/2023/CVE-2023-2309.yaml",
+      "upstream/http/cves/2026/CVE-2026-119155.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1581.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1581.yaml"
     ],
@@ -150142,6 +150205,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-8089.yaml",
       "upstream/http/cves/2026/CVE-2026-88804.yaml",
       "upstream/http/cves/2026/CVE-2026-93485.yaml",
+      "upstream/http/cves/2026/CVE-2026-94599.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9833.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-9833.yaml",
       "altmap_verified/http/miscellaneous/addeventlistener-detect.yaml",
