@@ -542,6 +542,7 @@ CVE-2026-0920,http/cves/2026/CVE-2026-0920.yaml
 CVE-2026-100397,http/cves/2026/CVE-2026-100397.yaml
 CVE-2026-100418,http/cves/2026/CVE-2026-100418.yaml
 CVE-2026-101767,http/cves/2026/CVE-2026-101767.yaml
+CVE-2026-102738,http/cves/2026/CVE-2026-102738.yaml
 CVE-2026-102878,http/cves/2026/CVE-2026-102878.yaml
 CVE-2026-103663,http/cves/2026/CVE-2026-103663.yaml
 CVE-2026-104129,http/cves/2026/CVE-2026-104129.yaml
@@ -552,6 +553,7 @@ CVE-2026-105740,http/cves/2026/CVE-2026-105740.yaml
 CVE-2026-10750,http/cves/2026/CVE-2026-10750.yaml
 CVE-2026-107654,http/cves/2026/CVE-2026-107654.yaml
 CVE-2026-107844,http/cves/2026/CVE-2026-107844.yaml
+CVE-2026-108107,http/cves/2026/CVE-2026-108107.yaml
 CVE-2026-109367,http/cves/2026/CVE-2026-109367.yaml
 CVE-2026-109618,http/cves/2026/CVE-2026-109618.yaml
 CVE-2026-109619,http/cves/2026/CVE-2026-109619.yaml
@@ -575,6 +577,7 @@ CVE-2026-118203,http/cves/2026/CVE-2026-118203.yaml
 CVE-2026-118421,http/cves/2026/CVE-2026-118421.yaml
 CVE-2026-118423,http/cves/2026/CVE-2026-118423.yaml
 CVE-2026-119155,http/cves/2026/CVE-2026-119155.yaml
+CVE-2026-11964,http/cves/2026/CVE-2026-11964.yaml
 CVE-2026-119977,http/cves/2026/CVE-2026-119977.yaml
 CVE-2026-120409,http/cves/2026/CVE-2026-120409.yaml
 CVE-2026-120701,http/cves/2026/CVE-2026-120701.yaml
@@ -617,9 +620,11 @@ CVE-2026-147683,http/cves/2026/CVE-2026-147683.yaml
 CVE-2026-147791,http/cves/2026/CVE-2026-147791.yaml
 CVE-2026-14849,http/cves/2026/CVE-2026-14849.yaml
 CVE-2026-14870,http/cves/2026/CVE-2026-14870.yaml
+CVE-2026-150156,http/cves/2026/CVE-2026-150156.yaml
 CVE-2026-15090,http/cves/2026/CVE-2026-15090.yaml
 CVE-2026-15094,http/cves/2026/CVE-2026-15094.yaml
 CVE-2026-154269,http/cves/2026/CVE-2026-154269.yaml
+CVE-2026-156125,http/cves/2026/CVE-2026-156125.yaml
 CVE-2026-156569,http/cves/2026/CVE-2026-156569.yaml
 CVE-2026-157914,http/cves/2026/CVE-2026-157914.yaml
 CVE-2026-15826,http/cves/2026/CVE-2026-15826.yaml
@@ -883,12 +888,15 @@ forgejo-panel,http/exposed-panels/forgejo-panel.yaml
 google-adk-api-exposed,http/exposed-panels/google-adk-api-exposed.yaml
 inventree-panel,http/exposed-panels/inventree-panel.yaml
 logto-panel,http/exposed-panels/logto-panel.yaml
+lubelogger-panel,http/exposed-panels/lubelogger-panel.yaml
 mguard-security-appliance-panel,http/exposed-panels/mguard-security-appliance-panel.yaml
 netbox-panel,http/exposed-panels/netbox-panel.yaml
 nezha-panel,http/exposed-panels/nezha-panel.yaml
 ombi-panel,http/exposed-panels/ombi-panel.yaml
+quickwit-panel,http/exposed-panels/quickwit-panel.yaml
 sap-cloud-connector-panel,http/exposed-panels/sap-cloud-connector-panel.yaml
 symantec-phishing-panel,http/exposed-panels/symantec/symantec-phishing-panel.yaml
+warpgate-panel,http/exposed-panels/warpgate-panel.yaml
 whoogle-search-panel,http/exposed-panels/whoogle-search-panel.yaml
 directus-api-exposure,http/exposures/apis/directus-api-exposure.yaml
 grafana-loki-api-exposure,http/exposures/apis/grafana-loki-api-exposure.yaml
@@ -1176,6 +1184,7 @@ joomla-com-booking-component,http/vulnerabilities/joomla/joomla-com-booking-comp
 lg-nas-rce,http/vulnerabilities/lg-nas-rce.yaml
 magento-polyshell-rce,http/vulnerabilities/magento/magento-polyshell-rce.yaml
 office-webapps-ssrf,http/vulnerabilities/microsoft/office-webapps-ssrf.yaml
+milvus-config-secret-disclosure,http/vulnerabilities/milvus/milvus-config-secret-disclosure.yaml
 netgear-dgn-rce,http/vulnerabilities/netgear/netgear-dgn-rce.yaml
 next-js-cache-poisoning,http/vulnerabilities/nextjs/next-js-cache-poisoning.yaml
 nextjs-middleware-cache,http/vulnerabilities/nextjs/nextjs-middleware-cache.yaml

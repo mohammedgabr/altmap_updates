@@ -643,6 +643,7 @@ CVE-2018-7314,http/cves/2018/CVE-2018-7314.yaml
 CVE-2018-7422,http/cves/2018/CVE-2018-7422.yaml
 CVE-2018-7467,http/cves/2018/CVE-2018-7467.yaml
 CVE-2018-7490,http/cves/2018/CVE-2018-7490.yaml
+CVE-2018-7602,http/cves/2018/CVE-2018-7602.yaml
 CVE-2018-7653,http/cves/2018/CVE-2018-7653.yaml
 CVE-2018-7662,http/cves/2018/CVE-2018-7662.yaml
 CVE-2018-7700,http/cves/2018/CVE-2018-7700.yaml
@@ -1094,6 +1095,7 @@ CVE-2020-9548,http/cves/2020/CVE-2020-9548.yaml
 CVE-2020-9757,http/cves/2020/CVE-2020-9757.yaml
 CVE-2021-1472,http/cves/2021/CVE-2021-1472.yaml
 CVE-2021-1499,http/cves/2021/CVE-2021-1499.yaml
+CVE-2021-20021,http/cves/2021/CVE-2021-20021.yaml
 CVE-2021-20086,http/cves/2021/CVE-2021-20086.yaml
 CVE-2021-20092,http/cves/2021/CVE-2021-20092.yaml
 CVE-2021-20114,http/cves/2021/CVE-2021-20114.yaml
@@ -2747,6 +2749,7 @@ CVE-2024-36857,http/cves/2024/CVE-2024-36857.yaml
 CVE-2024-36858,http/cves/2024/CVE-2024-36858.yaml
 CVE-2024-36991,http/cves/2024/CVE-2024-36991.yaml
 CVE-2024-37014,http/cves/2024/CVE-2024-37014.yaml
+CVE-2024-37032,http/cves/2024/CVE-2024-37032.yaml
 CVE-2024-37152,http/cves/2024/CVE-2024-37152.yaml
 CVE-2024-37259,http/cves/2024/CVE-2024-37259.yaml
 CVE-2024-37393,http/cves/2024/CVE-2024-37393.yaml
@@ -3212,6 +3215,7 @@ CVE-2025-64179,http/cves/2025/CVE-2025-64179.yaml
 CVE-2025-64446,http/cves/2025/CVE-2025-64446.yaml
 CVE-2025-64500,http/cves/2025/CVE-2025-64500.yaml
 CVE-2025-66472,http/cves/2025/CVE-2025-66472.yaml
+CVE-2025-66516,http/cves/2025/CVE-2025-66516.yaml
 CVE-2025-66744,http/cves/2025/CVE-2025-66744.yaml
 CVE-2025-67303,http/cves/2025/CVE-2025-67303.yaml
 CVE-2025-68043,http/cves/2025/CVE-2025-68043.yaml
@@ -3412,6 +3416,7 @@ CVE-2026-19092,http/cves/2026/CVE-2026-19092.yaml
 CVE-2026-19264,http/cves/2026/CVE-2026-19264.yaml
 CVE-2026-19490,http/cves/2026/CVE-2026-19490.yaml
 CVE-2026-19632,http/cves/2026/CVE-2026-19632.yaml
+CVE-2026-20079,http/cves/2026/CVE-2026-20079.yaml
 CVE-2026-2025,http/cves/2026/CVE-2026-2025.yaml
 CVE-2026-2113,http/cves/2026/CVE-2026-2113.yaml
 CVE-2026-21445,http/cves/2026/CVE-2026-21445.yaml
@@ -3786,6 +3791,7 @@ CVE-2026-96655,http/cves/2026/CVE-2026-96655.yaml
 CVE-2026-97359,http/cves/2026/CVE-2026-97359.yaml
 CVE-2026-9833,http/cves/2026/CVE-2026-9833.yaml
 CVE-2026-9848,http/cves/2026/CVE-2026-9848.yaml
+ibm-api-connect-panel,http/exposed-panels/ibm/ibm-api-connect-panel.yaml
 package-json,http/exposures/configs/package-json.yaml
 redmine-config,http/exposures/files/redmine-config.yaml
 ruby-rail-storage,http/exposures/files/ruby-rail-storage.yaml
@@ -3793,6 +3799,7 @@ ruby-secrets-file,http/exposures/files/secrets-file.yaml
 aws-access-key-value,http/exposures/tokens/amazon/aws-access-key-value.yaml
 crypto-address-detect,http/miscellaneous/crypto-address-detect.yaml
 locust-exposure,http/misconfiguration/locust-exposure.yaml
+php-debugbar-exposure,http/misconfiguration/php-debugbar-exposure.yaml
 anthropic-phish,http/osint/phishing/anthropic-phish.yaml
 audible-phish,http/osint/phishing/audible-phish.yaml
 azure-phish,http/osint/phishing/azure-phish.yaml
