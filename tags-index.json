@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:40:20Z",
+  "generated_at": "2026-12-31T04:45:58Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -119472,6 +119472,7 @@
       "altmap_verified/http/cves/2022/CVE-2022-41840.yaml",
       "altmap_verified/http/cves/2022/CVE-2022-41840.yaml",
       "upstream/http/cves/2022/CVE-2022-4328.yaml",
+      "altmap_verified/http/cves/2022/CVE-2022-4375.yaml",
       "altmap_verified/http/cves/2022/CVE-2022-43769.yaml",
       "altmap_verified/http/cves/2022/CVE-2022-43769.yaml",
       "altmap_verified/http/cves/2022/CVE-2022-43939.yaml",
@@ -121574,6 +121575,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-63030.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-63030.yaml",
       "upstream/http/cves/2026/CVE-2026-63077.yaml",
+      "altmap_verified/http/cves/2026/CVE-2026-63189.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-63219.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-63219.yaml",
       "upstream/http/cves/2026/CVE-2026-63520.yaml",
@@ -121586,6 +121588,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-65600.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-65600.yaml",
       "upstream/http/cves/2026/CVE-2026-65761.yaml",
+      "altmap_verified/http/cves/2026/CVE-2026-68524.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-6875.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-6875.yaml",
       "upstream/http/cves/2026/CVE-2026-71362.yaml",
