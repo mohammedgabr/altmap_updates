@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:45:58Z",
+  "generated_at": "2027-01-01T05:00:48Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -118627,6 +118627,7 @@
       "altmap_verified/http/cves/2020/CVE-2020-9314.yaml",
       "altmap_verified/http/cves/2020/CVE-2020-9344.yaml",
       "altmap_verified/http/cves/2020/CVE-2020-9344.yaml",
+      "altmap_verified/http/cves/2020/CVE-2020-9425.yaml",
       "upstream/http/cves/2020/CVE-2020-9480.yaml",
       "altmap_verified/http/cves/2020/CVE-2020-9496.yaml",
       "altmap_verified/http/cves/2020/CVE-2020-9496.yaml",
