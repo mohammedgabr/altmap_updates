@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:00:48Z",
+  "generated_at": "2027-01-02T04:34:19Z",
   "scope": "http",
   "tags": {
     "01generator": [
@@ -4599,6 +4599,7 @@
       "upstream/http/exposed-panels/lubelogger-panel.yaml",
       "altmap_verified/http/exposed-panels/mixpost-auth-panel.yaml",
       "altmap_verified/http/exposed-panels/mixpost-auth-panel.yaml",
+      "upstream/http/exposed-panels/tinyauth-panel.yaml",
       "upstream/http/exposed-panels/warpgate-panel.yaml",
       "altmap_verified/http/exposures/files/auth-json.yaml",
       "altmap_verified/http/exposures/files/auth-json.yaml",
@@ -35503,6 +35504,7 @@
       "altmap_verified/http/exposed-panels/tiny-file-manager.yaml",
       "altmap_verified/http/exposed-panels/tiny-rss-panel.yaml",
       "altmap_verified/http/exposed-panels/tiny-rss-panel.yaml",
+      "upstream/http/exposed-panels/tinyauth-panel.yaml",
       "altmap_verified/http/exposed-panels/tixeo-panel.yaml",
       "altmap_verified/http/exposed-panels/tixeo-panel.yaml",
       "altmap_verified/http/exposed-panels/tools4ever-ssrpm-panel.yaml",
@@ -35972,6 +35974,7 @@
       "altmap_verified/http/technologies/gemini-balance-detect.yaml",
       "altmap_verified/http/technologies/geonetwork-detect.yaml",
       "altmap_verified/http/technologies/geonetwork-detect.yaml",
+      "upstream/http/technologies/github-enterprise-server-detect.yaml",
       "altmap_verified/http/technologies/gladys-assistant-detect.yaml",
       "altmap_verified/http/technologies/gladys-assistant-detect.yaml",
       "altmap_verified/http/technologies/glitchtip-detect.yaml",
@@ -40259,6 +40262,7 @@
       "altmap_verified/http/exposed-panels/tiny-file-manager.yaml",
       "altmap_verified/http/exposed-panels/tiny-rss-panel.yaml",
       "altmap_verified/http/exposed-panels/tiny-rss-panel.yaml",
+      "upstream/http/exposed-panels/tinyauth-panel.yaml",
       "altmap_verified/http/exposed-panels/tixeo-panel.yaml",
       "altmap_verified/http/exposed-panels/tixeo-panel.yaml",
       "altmap_verified/http/exposed-panels/tooljet-panel.yaml",
@@ -48295,7 +48299,8 @@
       "upstream/http/cves/2019/CVE-2019-6793.yaml",
       "upstream/http/cves/2024/CVE-2024-0200.yaml",
       "altmap_verified/http/exposed-panels/redis-enterprise-panel.yaml",
-      "altmap_verified/http/exposed-panels/redis-enterprise-panel.yaml"
+      "altmap_verified/http/exposed-panels/redis-enterprise-panel.yaml",
+      "upstream/http/technologies/github-enterprise-server-detect.yaml"
     ],
     "enterprise-manager": [
       "altmap_verified/http/exposed-panels/veeam-backup-manager-login.yaml",
@@ -56037,6 +56042,9 @@
       "altmap_verified/http/exposed-panels/ghe-encrypt-saml.yaml",
       "altmap_verified/http/exposed-panels/ghe-encrypt-saml.yaml"
     ],
+    "ghes": [
+      "upstream/http/technologies/github-enterprise-server-detect.yaml"
+    ],
     "ghost": [
       "altmap_verified/http/cves/2021/CVE-2021-29484.yaml",
       "altmap_verified/http/cves/2021/CVE-2021-29484.yaml",
@@ -56256,6 +56264,7 @@
       "altmap_verified/http/osint/user-enumeration/github.yaml",
       "altmap_verified/http/osint/user-enumeration/github.yaml",
       "upstream/http/takeovers/github-takeover.yaml",
+      "upstream/http/technologies/github-enterprise-server-detect.yaml",
       "altmap_verified/http/token-spray/api-github.yaml",
       "altmap_verified/http/token-spray/api-github.yaml"
     ],
@@ -90145,6 +90154,7 @@
       "altmap_verified/http/exposed-panels/tiny-file-manager.yaml",
       "altmap_verified/http/exposed-panels/tiny-rss-panel.yaml",
       "altmap_verified/http/exposed-panels/tiny-rss-panel.yaml",
+      "upstream/http/exposed-panels/tinyauth-panel.yaml",
       "altmap_verified/http/exposed-panels/tixeo-panel.yaml",
       "altmap_verified/http/exposed-panels/tixeo-panel.yaml",
       "altmap_verified/http/exposed-panels/tooljet-panel.yaml",
@@ -108183,6 +108193,7 @@
       "altmap_verified/http/technologies/gitbook-detect.yaml",
       "altmap_verified/http/technologies/gitea-detect.yaml",
       "altmap_verified/http/technologies/gitea-detect.yaml",
+      "upstream/http/technologies/github-enterprise-server-detect.yaml",
       "altmap_verified/http/technologies/gladys-assistant-detect.yaml",
       "altmap_verified/http/technologies/gladys-assistant-detect.yaml",
       "altmap_verified/http/technologies/glitchtip-detect.yaml",
@@ -111340,6 +111351,9 @@
     "tiny_java_web_server_project": [
       "altmap_verified/http/cves/2021/CVE-2021-37573.yaml",
       "altmap_verified/http/cves/2021/CVE-2021-37573.yaml"
+    ],
+    "tinyauth": [
+      "upstream/http/exposed-panels/tinyauth-panel.yaml"
     ],
     "tinymce": [
       "altmap_verified/http/vulnerabilities/other/justboil-me-image-upload.yaml",
@@ -119656,6 +119670,7 @@
       "altmap_verified/http/cves/2023/CVE-2023-27639.yaml",
       "altmap_verified/http/cves/2023/CVE-2023-27639.yaml",
       "upstream/http/cves/2023/CVE-2023-27640.yaml",
+      "altmap_verified/http/cves/2023/CVE-2023-2780.yaml",
       "altmap_verified/http/cves/2023/CVE-2023-2796.yaml",
       "altmap_verified/http/cves/2023/CVE-2023-2796.yaml",
       "altmap_verified/http/cves/2023/CVE-2023-28121.yaml",
@@ -121170,6 +121185,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-119757.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-119757.yaml",
       "upstream/http/cves/2026/CVE-2026-119977.yaml",
+      "altmap_verified/http/cves/2026/CVE-2026-120201.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-120442.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-120442.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-120446.yaml",
@@ -121197,6 +121213,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-126752.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-126752.yaml",
       "upstream/http/cves/2026/CVE-2026-127006.yaml",
+      "upstream/http/cves/2026/CVE-2026-12741.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1277.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1277.yaml",
       "upstream/http/cves/2026/CVE-2026-128050.yaml",
@@ -121248,6 +121265,7 @@
       "altmap_verified/http/cves/2026/CVE-2026-1492.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-15015.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-15015.yaml",
+      "upstream/http/cves/2026/CVE-2026-15090.yaml",
       "upstream/http/cves/2026/CVE-2026-154269.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1557.yaml",
       "altmap_verified/http/cves/2026/CVE-2026-1557.yaml",

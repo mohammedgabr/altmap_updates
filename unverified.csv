@@ -896,6 +896,7 @@ ombi-panel,http/exposed-panels/ombi-panel.yaml
 quickwit-panel,http/exposed-panels/quickwit-panel.yaml
 sap-cloud-connector-panel,http/exposed-panels/sap-cloud-connector-panel.yaml
 symantec-phishing-panel,http/exposed-panels/symantec/symantec-phishing-panel.yaml
+tinyauth-panel,http/exposed-panels/tinyauth-panel.yaml
 warpgate-panel,http/exposed-panels/warpgate-panel.yaml
 whoogle-search-panel,http/exposed-panels/whoogle-search-panel.yaml
 directus-api-exposure,http/exposures/apis/directus-api-exposure.yaml
@@ -1104,6 +1105,7 @@ default-codeigniter-page,http/technologies/default-codeigniter-page.yaml
 element-web-detect,http/technologies/element-web-detect.yaml
 apache-httpd-eol,http/technologies/eol/apache-httpd-eol.yaml
 nginx-eol,http/technologies/eol/nginx-eol.yaml
+github-enterprise-server-detect,http/technologies/github-enterprise-server-detect.yaml
 grocy-detect,http/technologies/grocy-detect.yaml
 mastra-detect,http/technologies/mastra-detect.yaml
 mcp-inspector-detect,http/technologies/mcp-inspector-detect.yaml
